@@ -1,0 +1,70 @@
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
+namespace SamhainXenotypeHH;
+
+public enum SamhainCandyCategory { Deprived, Craving, Wanting, Satisfied, VerySatisfied }
+
+public class Need_SamhainCandy : Need
+{
+    public Need_SamhainCandy(Pawn pawn) : base(pawn) { }
+
+    public SamhainCandyCategory Category => CurLevel < 0.1f ? SamhainCandyCategory.Deprived : CurLevel < 0.25f ? SamhainCandyCategory.Craving : CurLevel < 0.4f ? SamhainCandyCategory.Wanting : CurLevel < 0.9f ? SamhainCandyCategory.Satisfied : SamhainCandyCategory.VerySatisfied;
+
+    public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true;
+
+    public override void NeedInterval()
+    {
+        if (!IsFrozen)
+            CurLevel -= def.fallPerDay / 60000f * 150f;
+    }
+
+    public void SatisfyByTreat()
+    {
+        CurLevel += 0.35f;
+    }
+}
+
+public class ThoughtWorker_SamhainCandy : ThoughtWorker
+{
+    protected override ThoughtState CurrentStateInternal(Pawn pawn)
+    {
+        Need_SamhainCandy need = pawn?.needs?.TryGetNeed<Need_SamhainCandy>();
+        if (need == null) return ThoughtState.Inactive;
+
+        return need.Category switch
+        {
+            SamhainCandyCategory.Deprived => ThoughtState.ActiveAtStage(0),
+            SamhainCandyCategory.Craving => ThoughtState.ActiveAtStage(1),
+            SamhainCandyCategory.Wanting => ThoughtState.ActiveAtStage(2),
+            SamhainCandyCategory.Satisfied => ThoughtState.ActiveAtStage(3),
+            SamhainCandyCategory.VerySatisfied => ThoughtState.ActiveAtStage(4),
+            _ => ThoughtState.Inactive
+        };
+    }
+}
+
+[StaticConstructorOnStartup]
+public static class SamhainCandyIngestionPatch
+{
+    static SamhainCandyIngestionPatch()
+    {
+        var target = AccessTools.Method(typeof(Thing), nameof(Thing.Ingested));
+        var postfix = AccessTools.Method(typeof(SamhainCandyIngestionPatch), nameof(IngestedPostfix));
+        if (target != null && postfix != null)
+            new Harmony("oldmanwhistler.SamhainXenotypeHH.CandyNeed").Patch(target, postfix: new HarmonyMethod(postfix));
+    }
+
+    private static void IngestedPostfix(Thing __instance, Pawn ingester)
+    {
+        if (__instance == null || ingester?.needs == null)
+            return;
+
+        string defName = __instance.def.defName;
+        if (defName != "Chocolate" && defName != "Yayo" && defName != "GoJuice")
+            return;
+
+        ingester.needs.TryGetNeed<Need_SamhainCandy>()?.SatisfyByTreat();
+    }
+}

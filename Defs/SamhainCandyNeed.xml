@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NeedDef>
+    <defName>OMW_Samhain_Candy</defName>
+    <needClass>SamhainXenotypeHH.Need_SamhainCandy</needClass>
+    <label>candy craving</label>
+    <description>A craving for chocolate and potent chemical treats.</description>
+    <minIntelligence>Humanlike</minIntelligence>
+    <colonistAndPrisonersOnly>true</colonistAndPrisonersOnly>
+    <fallPerDay>12</fallPerDay>
+    <listPriority>75</listPriority>
+  </NeedDef>
+
+  <ThoughtDef>
+    <defName>OMW_SamhainCandy</defName>
+    <workerClass>SamhainXenotypeHH.ThoughtWorker_SamhainCandy</workerClass>
+    <stages>
+      <li>
+        <label>hollow rot</label>
+        <description>My teeth ache in my gums and my stomach feels like an empty sack. If they won't give me sweets, I'll have to take a piece out of them.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>gnawing sugar-hunger</label>
+        <description>My tongue tastes like ash and dry leaves. Something sweet needs to dissolve in my mouth soon, before the mask starts itching.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>sour spit</label>
+        <description>The sugar is fading from my blood. Everything smells too much like people and damp dirt.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>sugar-calmed</label>
+        <description>Thick sugar coats my throat and quiets the twitching in my hands. The trick can wait until later.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>rot-sweet euphoria</label>
+        <description>Black syrup hums behind my eyes and my teeth feel sharp and clean. Nobody has to get carved tonight.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

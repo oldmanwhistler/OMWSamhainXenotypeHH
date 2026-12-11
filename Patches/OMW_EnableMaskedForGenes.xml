@@ -5,4 +5,8 @@
     <value><enablesNeeds><li>OMW_Samhain_Masked</li></enablesNeeds></value>
   </Operation>
 
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/GeneDef[defName="OMW_Samhain_SweetTooth"]</xpath>
+    <value><enablesNeeds><li>OMW_Samhain_Candy</li></enablesNeeds></value>
+  </Operation>
 </Patch>
