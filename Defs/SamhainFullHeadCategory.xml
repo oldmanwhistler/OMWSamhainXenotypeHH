@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>OMW_FullHeadApparel</defName>
+    <label>full-head apparel</label>
+    <parent>Headgear</parent>
+  </ThingCategoryDef>
+</Defs>
