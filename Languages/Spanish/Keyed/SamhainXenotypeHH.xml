@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>Disfraces</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Equipo FullHead adicional</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>Registro</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>Comestibles</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>No hay consumibles para la necesidad de dulces cargados.</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>Aumento de necesidad: {0}%</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>Trabajador-Samhain</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>Soldado-Samhain</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Estas prendas cubren toda la cabeza, pero no están en la lista de disfraces seleccionados. Al activarlas, pueden elegirse como prendas para la cabeza. Todas empiezan desactivadas.</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>No hay prendas FullHead adicionales cargadas.</OMW_NoAdditionalFullHeadItems>

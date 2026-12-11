@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>의상</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>추가 FullHead 장비</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>로그</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>섭취물</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>사탕 욕구를 채우는 섭취물이 로드되지 않았습니다.</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>욕구 증가량: {0}%</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>작업자-삼하인</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>병사-삼하인</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>이 의류는 머리 전체를 덮지만 엄선된 의상 목록에는 포함되지 않습니다. 활성화하면 머리 장비로 선택될 수 있으며, 기본값은 모두 비활성화입니다.</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>로드된 추가 FullHead 의류가 없습니다.</OMW_NoAdditionalFullHeadItems>

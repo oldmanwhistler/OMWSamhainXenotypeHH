@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>衣装</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>追加のFullHead装備</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>ログ</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>食べ物</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>キャンディ欲求を満たす消耗品は読み込まれていません。</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>欲求の回復量：{0}%</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>作業者-サムハイン</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>兵士-サムハイン</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>これらの装備は頭部全体を覆いますが、厳選された衣装一覧には含まれていません。有効にすると頭部装備として選ばれる場合があります。初期状態ではすべて無効です。</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>追加のFullHead装備は読み込まれていません。</OMW_NoAdditionalFullHeadItems>

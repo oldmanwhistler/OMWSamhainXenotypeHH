@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>Костюмы</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Дополнительные FullHead-предметы</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>Журнал</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>Еда</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>Не загружено ни одного продукта для потребности в сладком.</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>Пополнение потребности: {0}%</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>Рабочий-Самайн</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>Солдат-Самайн</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Эти предметы закрывают всю голову, но не входят в список подобранных костюмов. Если включить предмет, он может быть выбран в качестве головного убора. По умолчанию все отключены.</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>Дополнительные предметы FullHead не загружены.</OMW_NoAdditionalFullHeadItems>

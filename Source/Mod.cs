@@ -8,6 +8,7 @@ public class SamhainXenotypeHHMod : Mod
 {
     private Vector2 settingsScrollPosition;
     private Vector2 additionalFullHeadScrollPosition;
+    private Vector2 ediblesScrollPosition;
     private int selectedSettingsTab;
 
     public SamhainXenotypeHHMod(ModContentPack content) : base(content)
@@ -24,10 +25,11 @@ public class SamhainXenotypeHHMod : Mod
     public override void DoSettingsWindowContents(Rect inRect)
     {
         const float tabHeight = 34f;
-        float tabWidth = inRect.width / 3f;
+        float tabWidth = inRect.width / 4f;
         Rect costumesTab = new(inRect.x, inRect.y, tabWidth, tabHeight);
         Rect additionalTab = new(inRect.x + tabWidth, inRect.y, tabWidth, tabHeight);
         Rect loggingTab = new(inRect.x + tabWidth * 2f, inRect.y, tabWidth, tabHeight);
+        Rect ediblesTab = new(inRect.x + tabWidth * 3f, inRect.y, tabWidth, tabHeight);
 
         if (selectedSettingsTab == 0)
             Widgets.DrawHighlight(costumesTab);
@@ -43,6 +45,11 @@ public class SamhainXenotypeHHMod : Mod
             Widgets.DrawHighlight(loggingTab);
         if (Widgets.ButtonText(loggingTab, "OMW_SettingsTabLogging".Translate()))
             selectedSettingsTab = 2;
+
+        if (selectedSettingsTab == 3)
+            Widgets.DrawHighlight(ediblesTab);
+        if (Widgets.ButtonText(ediblesTab, "OMW_SettingsTabEdibles".Translate()))
+            selectedSettingsTab = 3;
 
         Rect contents = new(inRect.x, inRect.y + tabHeight + 6f, inRect.width, inRect.height - tabHeight - 6f);
         if (selectedSettingsTab == 0)
@@ -71,8 +78,10 @@ public class SamhainXenotypeHHMod : Mod
         }
         else if (selectedSettingsTab == 1)
             SamhainAdditionalFullHeadSettingsPage.Draw(contents, Settings, ref additionalFullHeadScrollPosition, WriteSettings);
-        else
+        else if (selectedSettingsTab == 2)
             DrawLoggingSettings(contents);
+        else
+            SamhainEdiblesSettingsPage.Draw(contents, ref ediblesScrollPosition);
     }
 
     private void DrawLoggingSettings(Rect inRect)

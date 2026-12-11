@@ -40,6 +40,31 @@ public static class DebugActions_Samhain
         SpawnAllCostumes(child: true, UI.MouseCell());
     }
 
+    [DebugAction("Pawns", "Spawn Samhain candy ingestibles", actionType = DebugActionType.ToolMap, allowedGameStates = AllowedGameStates.PlayingOnMap)]
+    public static void SpawnAllCandyIngestibles()
+    {
+        Map map = Find.CurrentMap;
+        if (map == null)
+            return;
+
+        IntVec3 clickedCell = UI.MouseCell();
+        if (!clickedCell.InBounds(map))
+            clickedCell = map.Center;
+
+        foreach (SamhainCandyIngestibleDef ingestibleDef in DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading)
+        {
+            ThingDef? thingDef = ingestibleDef.ingestible;
+            if (thingDef == null)
+                continue;
+
+            Thing thing = ThingMaker.MakeThing(thingDef);
+            if (thing.def.stackLimit > 1)
+                thing.stackCount = thing.def.stackLimit;
+            if (!GenPlace.TryPlaceThing(thing, clickedCell, map, ThingPlaceMode.Near))
+                thing.Destroy();
+        }
+    }
+
     private static void SpawnAllCostumes(bool child, IntVec3 clickedCell)
     {
         Map map = Find.CurrentMap;

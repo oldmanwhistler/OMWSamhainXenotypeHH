@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>Costumes</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Équipement FullHead supplémentaire</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>Journal</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>Consommables</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>Aucun consommable de besoin en friandises n’est chargé.</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>Gain du besoin : {0} %</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>Ouvrier-Samhain</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>Soldat-Samhain</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Ces vêtements couvrent toute la tête, mais ne figurent pas dans la liste de costumes sélectionnés. Activés, ils peuvent être choisis comme couvre-chef. Ils sont tous désactivés par défaut.</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>Aucun vêtement FullHead supplémentaire n’est chargé.</OMW_NoAdditionalFullHeadItems>

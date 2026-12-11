@@ -4,6 +4,11 @@
   <OMW_SettingsTabCostumes>服饰</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>其他全头覆盖装备</OMW_SettingsTabAdditionalFullHead>
   <OMW_SettingsTabLogging>日志</OMW_SettingsTabLogging>
+  <OMW_SettingsTabEdibles>可食用物</OMW_SettingsTabEdibles>
+  <OMW_NoCandyIngestibles>没有已加载的糖果需求消耗品。</OMW_NoCandyIngestibles>
+  <OMW_CandyNeedGain>需求增量：{0}%</OMW_CandyNeedGain>
+  <OMW_WorkerSamhainPolicyLabel>工人-萨温</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>士兵-萨温</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>这些装备覆盖整个头部，但不在精选服饰列表中。启用后，它们可能会作为头部装备被选中；默认全部关闭。</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>当前没有已加载的其他 FullHead 装备。</OMW_NoAdditionalFullHeadItems>
