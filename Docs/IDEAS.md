@@ -1,3 +1,4 @@
 # Ideas
 
-- Ideology presets? VME adds some. Samhain friendly one with darkness / forceful conversion?
+- FullHead apparel preset
+- [Anime Style Mask](https://steamcommunity.com/sharedfiles/filedetails/?id=3837737807)
