@@ -28,7 +28,10 @@ public static class SamhainApparelPolicies
     private static void OutfitDatabaseExposeDataPostfix(OutfitDatabase __instance)
     {
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
+        {
             EnsureSamhainPolicies(__instance);
+            ResetSamhainPolicies(__instance);
+        }
     }
 
     private static void EnsureSamhainPolicies(OutfitDatabase database)
@@ -43,9 +46,14 @@ public static class SamhainApparelPolicies
         if (database == null)
             return false;
 
+        ResetSamhainPolicies(database);
+        return true;
+    }
+
+    private static void ResetSamhainPolicies(OutfitDatabase database)
+    {
         ResetPolicy(database, "OutfitWorker", "OMW_WorkerSamhainPolicyLabel");
         ResetPolicy(database, "OutfitSoldier", "OMW_SoldierSamhainPolicyLabel");
-        return true;
     }
 
     private static void EnsurePolicy(OutfitDatabase database, string sourcePolicyKey, string labelKey)

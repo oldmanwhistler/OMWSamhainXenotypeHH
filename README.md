@@ -38,15 +38,21 @@ The Costumed gene enables the Masked need to wear a full head covering.
 
 ![gene](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/costumed.png)
 
-![anonymity](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/need_masks.png)
+![Masked](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/need_masks.png)
 
-## Desserts Need
+### Masked Apparel Policies
 
-The Sweet Tooth gene enables the Desserts need to eat desserts from Vanilla Cooking Expanded.
+To make life easier there are two new apparel policies "Worker-Masked" and "Soldier-Masked" that are copies of the worker/soldier policies but only allow FullHead apparel.
+
+There is a mod setting on the Debug tab that will update the apparel policy if you've changed Worker/Soldier. It will also update whenever a save is loaded.
+
+## Candy Need
+
+The Sweet Tooth gene enables the Candy need. The mod settings Candy tab has a [list of all the food/drugs that satisfy the candy need](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy.md) based on the other mods you have installed.
 
 ![gene](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/sweet_tooth.png)
 
-![desserts](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/need_sweets.png)
+![Candy](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/need_sweets.png)
 
 ## Costume Pool
 
