@@ -7,7 +7,7 @@
     <description>A craving for chocolate and potent chemical treats.</description>
     <minIntelligence>Humanlike</minIntelligence>
     <colonistAndPrisonersOnly>true</colonistAndPrisonersOnly>
-    <fallPerDay>4</fallPerDay>
+    <fallPerDay>0.033333335</fallPerDay>
     <listPriority>75</listPriority>
   </NeedDef>
 
