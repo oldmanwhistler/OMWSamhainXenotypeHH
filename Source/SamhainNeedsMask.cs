@@ -11,7 +11,12 @@ public class Need_SamhainMasked : Need
 {
     public Need_SamhainMasked(Pawn pawn) : base(pawn) { }
 
-    public SamhainMaskedCategory Category => CurLevel < 0.1f ? SamhainMaskedCategory.Violated : CurLevel < 0.2f ? SamhainMaskedCategory.Compromised : CurLevel < 0.3f ? SamhainMaskedCategory.Threatened : CurLevel < 0.7f ? SamhainMaskedCategory.Anonymous : SamhainMaskedCategory.CompletelyAnonymous;
+    public SamhainMaskedCategory Category => 
+                CurLevel < 0.1f ? SamhainMaskedCategory.Violated : 
+                CurLevel < 0.2f ? SamhainMaskedCategory.Compromised : 
+                CurLevel < 0.3f ? SamhainMaskedCategory.Threatened : 
+                CurLevel < 0.75f ? SamhainMaskedCategory.Anonymous : 
+                SamhainMaskedCategory.CompletelyAnonymous;
 
     public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true;
 

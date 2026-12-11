@@ -7,7 +7,7 @@
     <description>A craving for chocolate and potent chemical treats.</description>
     <minIntelligence>Humanlike</minIntelligence>
     <colonistAndPrisonersOnly>true</colonistAndPrisonersOnly>
-    <fallPerDay>12</fallPerDay>
+    <fallPerDay>4</fallPerDay>
     <listPriority>75</listPriority>
   </NeedDef>
 
@@ -30,6 +30,10 @@
         <description>The sugar is fading from my blood. Everything smells too much like people and damp dirt.</description>
         <baseMoodEffect>-4</baseMoodEffect>
       </li>
+      <li>
+        <label>satisfied</label>
+        <description>My belly is full and my knife is sharp.</description>        
+      </li>      
       <li>
         <label>sugar-calmed</label>
         <description>Thick sugar coats my throat and quiets the twitching in my hands. The trick can wait until later.</description>

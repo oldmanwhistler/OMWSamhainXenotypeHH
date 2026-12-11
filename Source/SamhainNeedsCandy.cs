@@ -4,13 +4,18 @@ using Verse;
 
 namespace SamhainXenotypeHH;
 
-public enum SamhainCandyCategory { Deprived, Craving, Wanting, Satisfied, VerySatisfied }
+public enum SamhainCandyCategory { Deprived, Craving, Wanting, Satisfied, VerySatisfied, Humming }
 
 public class Need_SamhainCandy : Need
 {
     public Need_SamhainCandy(Pawn pawn) : base(pawn) { }
 
-    public SamhainCandyCategory Category => CurLevel < 0.1f ? SamhainCandyCategory.Deprived : CurLevel < 0.25f ? SamhainCandyCategory.Craving : CurLevel < 0.4f ? SamhainCandyCategory.Wanting : CurLevel < 0.9f ? SamhainCandyCategory.Satisfied : SamhainCandyCategory.VerySatisfied;
+    public SamhainCandyCategory Category => 
+            CurLevel < 0.1f ? SamhainCandyCategory.Deprived : 
+            CurLevel < 0.2f ? SamhainCandyCategory.Craving : 
+            CurLevel < 0.35f ? SamhainCandyCategory.Wanting : 
+            CurLevel < 0.7f ? SamhainCandyCategory.Satisfied : 
+            CurLevel < 0.85f ? SamhainCandyCategory.VerySatisfied : SamhainCandyCategory.Humming;
 
     public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true;
 
@@ -40,6 +45,7 @@ public class ThoughtWorker_SamhainCandy : ThoughtWorker
             SamhainCandyCategory.Wanting => ThoughtState.ActiveAtStage(2),
             SamhainCandyCategory.Satisfied => ThoughtState.ActiveAtStage(3),
             SamhainCandyCategory.VerySatisfied => ThoughtState.ActiveAtStage(4),
+            SamhainCandyCategory.Humming => ThoughtState.ActiveAtStage(5),
             _ => ThoughtState.Inactive
         };
     }
