@@ -25,10 +25,16 @@ public class Need_SamhainCandy : Need
             CurLevel -= def.fallPerDay / 60000f * 150f;
     }
 
-    public void SatisfyByTreat()
+    public void SatisfyByTreat(float amount)
     {
-        CurLevel += 0.35f;
+        CurLevel += amount;
     }
+}
+
+public class SamhainCandyIngestibleDef : Def
+{
+    public ThingDef? ingestible;
+    public float needGain = 0.35f;
 }
 
 public class ThoughtWorker_SamhainCandy : ThoughtWorker
@@ -67,10 +73,17 @@ public static class SamhainCandyIngestionPatch
         if (__instance == null || ingester?.needs == null)
             return;
 
-        string defName = __instance.def.defName;
-        if (defName != "Chocolate" && defName != "Yayo" && defName != "GoJuice")
+        Need_SamhainCandy need = ingester.needs.TryGetNeed<Need_SamhainCandy>();
+        if (need == null)
             return;
 
-        ingester.needs.TryGetNeed<Need_SamhainCandy>()?.SatisfyByTreat();
+        foreach (SamhainCandyIngestibleDef ingestibleDef in DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading)
+        {
+            if (ingestibleDef.ingestible == __instance.def)
+            {
+                need.SatisfyByTreat(ingestibleDef.needGain);
+                return;
+            }
+        }
     }
 }
