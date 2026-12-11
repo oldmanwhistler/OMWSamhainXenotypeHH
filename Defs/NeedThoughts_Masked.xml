@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NeedDef>
+    <defName>OMW_Samhain_Masked</defName>
+    <needClass>SamhainXenotypeHH.Need_SamhainMasked</needClass>
+    <label>Masked</label>
+    <description>Masked tracks how thoroughly a person's identity is concealed, shifting from cold calm behind a mask to frantic paranoia when exposed.</description>
+    <minIntelligence>Humanlike</minIntelligence>
+    <colonistAndPrisonersOnly>true</colonistAndPrisonersOnly>
+    <seekerRisePerHour>0.60</seekerRisePerHour>
+    <seekerFallPerHour>0.02</seekerFallPerHour>
+    <listPriority>80</listPriority>
+  </NeedDef>
+  <ThoughtDef>
+    <defName>OMW_Samhain_NeedMasked</defName>
+    <workerClass>SamhainXenotypeHH.ThoughtWorker_SamhainNeedMasked</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>unmasked</label>
+        <description>They’ve seen my face. The myth is dead, and I’m just flesh and blood like the rest of them.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>visage seen</label>
+        <description>My face has been seen. Every glance feels like an accusation.</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>veil thinning</label>
+        <description>I'm getting careless. I need to cover up before someone connects the dots.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>faceless</label>
+        <description>Behind the mask, I am untouchable. Just a shape in the dark.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

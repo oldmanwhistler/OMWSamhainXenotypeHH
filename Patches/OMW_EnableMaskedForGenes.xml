@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/GeneDef[defName="OMW_Samhain_Costumed"]</xpath>
+    <value><enablesNeeds><li>OMW_Samhain_Masked</li></enablesNeeds></value>
+  </Operation>
+
+</Patch>
