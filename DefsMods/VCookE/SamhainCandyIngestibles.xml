@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCESimpleDessert</defName>
+    <ingestible>VCE_SimpleDessert</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCEFineDessert</defName>
+    <ingestible>VCE_FineDessert</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCELavishDessert</defName>
+    <ingestible>VCE_LavishDessert</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCEGourmetDessert</defName>
+    <ingestible>VCE_GourmetDessert</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCESugarcane</defName>
+    <ingestible>VCE_Sugarcane</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+</Defs>

@@ -10,10 +10,11 @@
 
 ## What You Get
 
-- Samhain with Costumed gene will have anonymity need from Vanilla Memes and Structures Expanded no matter what their Ideology is.
-- Samhain with Sweet Tooth gene will have dessert need from Vanilla Cooking Expanded no matter what their Ideology is.
+- Samhain with Masked gene will have to wear FullHead covering masks.
+  - Worker-Masked and Soldier-Masked automatic apparel presets to make setup easier.
+- Samhain with Sweet Tooth gene will require "candy".
 - Costume Pool: Samhain joiners wear costumes from various mods if they are installed.
-- Ideology Presets: Adds 4 new ideology presets themed around Darkness.
+- Ideology Presets: Adds 2-4 new ideology presets themed around Darkness.
 
 ## Inspiration
 
@@ -28,8 +29,8 @@ Inspired by [Sam: The Soul of Halloween](https://samthesoulofhalloween.com/) cre
 
 These aren't required but they unlock additional content.
 
-- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) (for Anonymity need with Costumed gene)
-- [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) - for Dessert need with Sweet Tooth gene.
+- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) - Adds ideology presets.
+- [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) - Desserts and sugar fulfill Sweet Tooth candy need.
 - [Sam's Trick or Treat costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - Costume from the movie.
 
 ## Masked Need
@@ -92,7 +93,6 @@ Roleplay as Jawas.
 ## Technical Details
 
 - Safe to add to save. Safe to remove from save if you leave the base Samhain Xenotype mod in.
-- VME and VCE are patched so that Anonymity and Dessert needs can be enabled by genes.
 - There are several costume masks that aren't FullHead apparel, but I patch them so they work with the anonymity need because they are COOL and HALLOWEEN THEMED.
   - Lava’s Spooky Halloween: Cambion Mask, Harlequin Mask, Devil Mask, Skull Mask — originally Eyes.
   - Lisa’s Peasant Apparel: Executioner Hood, Plague Doctor Mask — originally UpperHead.

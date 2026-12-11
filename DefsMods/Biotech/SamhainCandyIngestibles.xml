@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_HemogenPack</defName>
+    <ingestible>HemogenPack</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+</Defs>

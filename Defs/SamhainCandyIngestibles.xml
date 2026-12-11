@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_Chocolate</defName>
     <ingestible>Chocolate</ingestible>
     <needGain>0.35</needGain>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_Yayo</defName>
     <ingestible>Yayo</ingestible>
     <needGain>0.35</needGain>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_GoJuice</defName>
     <ingestible>GoJuice</ingestible>
+    <needGain>0.35</needGain>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_HumanMeat</defName>
+    <ingestible>Meat_Human</ingestible>
     <needGain>0.35</needGain>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>

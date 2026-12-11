@@ -9,8 +9,8 @@
   <OMW_SettingsTabEdibles>Edibles</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>No candy-need ingestibles are loaded.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Need gain: {0}%</OMW_CandyNeedGain>
-  <OMW_WorkerSamhainPolicyLabel>Worker-Samhain</OMW_WorkerSamhainPolicyLabel>
-  <OMW_SoldierSamhainPolicyLabel>Soldier-Samhain</OMW_SoldierSamhainPolicyLabel>
+  <OMW_WorkerSamhainPolicyLabel>Worker-Masked</OMW_WorkerSamhainPolicyLabel>
+  <OMW_SoldierSamhainPolicyLabel>Soldier-Masked</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>These apparel items cover the full head but are not in the curated costume list. Enabled items may be selected as headwear; all start disabled.</OMW_AdditionalFullHeadDescription>
   <OMW_AdditionalFullHeadItemLine>{0} — {1}</OMW_AdditionalFullHeadItemLine>
   <OMW_NoAdditionalFullHeadItems>No additional FullHead apparel is loaded.</OMW_NoAdditionalFullHeadItems>
