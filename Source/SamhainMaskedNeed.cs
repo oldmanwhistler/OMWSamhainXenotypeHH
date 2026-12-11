@@ -30,8 +30,6 @@ public class ThoughtWorker_SamhainNeedMasked : ThoughtWorker
 {
     protected override ThoughtState CurrentStateInternal(Pawn pawn)
     {
-        if (pawn?.ideo?.Ideo?.HasPrecept(DefDatabase<PreceptDef>.GetNamedSilentFail("VME_Masked_Required")) == true)
-            return ThoughtState.Inactive;
         Need_SamhainMasked need = pawn?.needs?.TryGetNeed<Need_SamhainMasked>();
         if (need == null) return ThoughtState.Inactive;
         return need.Category switch
