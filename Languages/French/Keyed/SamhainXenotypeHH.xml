@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>Xénotype Samhain - Faims cachées</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>Costumes</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Équipement FullHead supplémentaire</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>Journal</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>Débogage</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>Réinitialiser les tenues Samhain</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>Les tenues Samhain ont été recréées depuis les tenues Ouvrier et Soldat par défaut.</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>Consommables</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>Aucun consommable de besoin en friandises n’est chargé.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Gain du besoin : {0} %</OMW_CandyNeedGain>

@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>Ксенотип Самайна — тайный голод</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>Костюмы</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Дополнительные FullHead-предметы</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>Журнал</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>Отладка</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>Сбросить правила одежды Самайна</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>Правила одежды Самайна сброшены по стандартным правилам рабочего и солдата.</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>Еда</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>Не загружено ни одного продукта для потребности в сладком.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Пополнение потребности: {0}%</OMW_CandyNeedGain>

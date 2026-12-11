@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>삼하인 제노타입 - 숨겨진 굶주림</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>의상</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>추가 FullHead 장비</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>로그</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>디버그</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>삼하인 의상 정책 초기화</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>기본 작업자 및 병사 정책을 바탕으로 삼하인 의상 정책을 초기화했습니다.</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>섭취물</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>사탕 욕구를 채우는 섭취물이 로드되지 않았습니다.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>욕구 증가량: {0}%</OMW_CandyNeedGain>

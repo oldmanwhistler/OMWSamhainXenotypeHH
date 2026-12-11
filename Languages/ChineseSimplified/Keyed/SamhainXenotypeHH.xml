@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>萨温异种 - 隐秘的饥饿</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>服饰</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>其他全头覆盖装备</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>日志</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>调试</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>重置萨温服装规则</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>已根据默认工人和士兵规则重置萨温服装规则。</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>可食用物</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>没有已加载的糖果需求消耗品。</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>需求增量：{0}%</OMW_CandyNeedGain>

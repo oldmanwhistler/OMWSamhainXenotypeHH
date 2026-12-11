@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>Samhain Xenotype - Hidden Hungers</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>Costumes</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>Additional FullHead</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>Logging</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>Debug</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>Reset Samhain Apparel policies</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>Samhain Apparel policies reset from the default Worker and Soldier policies.</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>Edibles</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>No candy-need ingestibles are loaded.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Need gain: {0}%</OMW_CandyNeedGain>

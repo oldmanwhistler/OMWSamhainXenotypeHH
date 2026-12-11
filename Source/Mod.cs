@@ -43,7 +43,7 @@ public class SamhainXenotypeHHMod : Mod
 
         if (selectedSettingsTab == 2)
             Widgets.DrawHighlight(loggingTab);
-        if (Widgets.ButtonText(loggingTab, "OMW_SettingsTabLogging".Translate()))
+        if (Widgets.ButtonText(loggingTab, "OMW_SettingsTabDebug".Translate()))
             selectedSettingsTab = 2;
 
         if (selectedSettingsTab == 3)
@@ -79,12 +79,12 @@ public class SamhainXenotypeHHMod : Mod
         else if (selectedSettingsTab == 1)
             SamhainAdditionalFullHeadSettingsPage.Draw(contents, Settings, ref additionalFullHeadScrollPosition, WriteSettings);
         else if (selectedSettingsTab == 2)
-            DrawLoggingSettings(contents);
+            DrawDebugSettings(contents);
         else
             SamhainEdiblesSettingsPage.Draw(contents, ref ediblesScrollPosition);
     }
 
-    private void DrawLoggingSettings(Rect inRect)
+    private void DrawDebugSettings(Rect inRect)
     {
         bool enabled = Settings.LogCostumeAssignments;
         Widgets.CheckboxLabeled(inRect.TopPartPixels(30f), "OMW_LogCostumeAssignments".Translate(), ref enabled);
@@ -95,5 +95,12 @@ public class SamhainXenotypeHHMod : Mod
             Log.Message($"[OMW] Costume assignment logging {(enabled ? "enabled" : "disabled")}.");
         }
         Widgets.Label(new Rect(inRect.x, inRect.y + 36f, inRect.width, 44f), "OMW_LogCostumeAssignmentsDescription".Translate());
+
+        Rect resetButton = new(inRect.x, inRect.y + 92f, 280f, 34f);
+        if (Widgets.ButtonText(resetButton, "OMW_ResetSamhainApparelPolicies".Translate()))
+        {
+            if (SamhainApparelPolicies.ResetSamhainPolicies())
+                Messages.Message("OMW_SamhainApparelPoliciesReset".Translate(), MessageTypeDefOf.PositiveEvent, historical: false);
+        }
     }
 }

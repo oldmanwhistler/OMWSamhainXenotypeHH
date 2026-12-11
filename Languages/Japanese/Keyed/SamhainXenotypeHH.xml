@@ -3,7 +3,9 @@
   <OMW_SamhainSettingsCategory>サムハイン異種族 — 隠された飢え</OMW_SamhainSettingsCategory>
   <OMW_SettingsTabCostumes>衣装</OMW_SettingsTabCostumes>
   <OMW_SettingsTabAdditionalFullHead>追加のFullHead装備</OMW_SettingsTabAdditionalFullHead>
-  <OMW_SettingsTabLogging>ログ</OMW_SettingsTabLogging>
+  <OMW_SettingsTabDebug>デバッグ</OMW_SettingsTabDebug>
+  <OMW_ResetSamhainApparelPolicies>サムハインの服装ポリシーをリセット</OMW_ResetSamhainApparelPolicies>
+  <OMW_SamhainApparelPoliciesReset>標準の作業者・兵士ポリシーからサムハインの服装ポリシーをリセットしました。</OMW_SamhainApparelPoliciesReset>
   <OMW_SettingsTabEdibles>食べ物</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>キャンディ欲求を満たす消耗品は読み込まれていません。</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>欲求の回復量：{0}%</OMW_CandyNeedGain>
