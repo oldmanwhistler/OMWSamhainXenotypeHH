@@ -22,20 +22,19 @@ Inspired by [Sam: The Soul of Halloween](https://samthesoulofhalloween.com/) cre
 ## Minimum Requirements
 
 - Biotech DLC
-- Ideology DLC
 - [Samhain Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3829680933) (and it's dependencies)
-- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) (for Anonymity need with Costumed gene)
 
 ## Additional Content
 
 These aren't required but they unlock additional content.
 
+- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) (for Anonymity need with Costumed gene)
 - [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) - for Dessert need with Sweet Tooth gene.
 - [Sam's Trick or Treat costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - Costume from the movie.
 
-## Anonymity Need
+## Masked Need
 
-The Costumed gene enables the Anonymity need to wear full head covering.
+The Costumed gene enables the Masked need to wear a full head covering.
 
 ![gene](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/costumed.png)
 
@@ -64,7 +63,7 @@ See [list of mods supported for the Costume Pool](https://github.com/oldmanwhist
 
 ## Ideology Presets
 
-Adds four darkness-based ideology presets using existing memes.
+Adds darkness-based ideology presets using existing memes and memes from Vanilla Expanded.
 
 ### Shadow Raiders
 
