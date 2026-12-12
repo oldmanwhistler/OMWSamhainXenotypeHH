@@ -13,57 +13,80 @@ internal static class SamhainEdiblesSettingsPage
 
     public static void Draw(Rect inRect, ref Vector2 scrollPosition)
     {
-        List<SamhainCandyIngestibleDef> ingestibles = DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading
+        List<(string sourceMod, List<SamhainCandyIngestibleDef> entries)> groups = DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading
             .Where(def => def.ingestible != null)
-            .OrderBy(def => def.ingestible!.LabelCap.ToString())
+            .GroupBy(def => def.ingestible!.modContentPack?.Name ?? "OMW_UnknownMod".Translate().ToString())
+            .OrderBy(group => group.Key)
+            .Select(group => (group.Key, group.OrderBy(def => def.ingestible!.LabelCap.ToString()).ToList()))
             .ToList();
 
-        if (ingestibles.Count == 0)
+        if (groups.Count == 0)
         {
             Widgets.Label(inRect, "OMW_NoCandyIngestibles".Translate());
             return;
         }
 
-        float textWidth = inRect.width - IconSize - 24f;
+        float contentWidth = inRect.width - 16f;
+        float textWidth = contentWidth - IconSize - 24f;
+        const float groupHeaderHeight = 32f;
+        const float nameHeight = 24f;
         Text.Font = GameFont.Tiny;
         float lineHeight = Mathf.Max(18f, Mathf.Ceil(Text.LineHeight) + 2f);
-        List<float> rowHeights = new(ingestibles.Count);
+        List<List<float>> rowHeights = new();
         float contentHeight = RowPadding;
-        foreach (SamhainCandyIngestibleDef entry in ingestibles)
+        foreach ((string _, List<SamhainCandyIngestibleDef> entries) in groups)
         {
-            string description = entry.ingestible!.DescriptionDetailed;
-            float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(description, textWidth));
-            float height = Mathf.Max(IconSize + RowPadding, lineHeight * 2f + descriptionHeight + RowPadding);
-            rowHeights.Add(height);
-            contentHeight += height;
+            contentHeight += groupHeaderHeight + RowPadding;
+            List<float> heights = new(entries.Count);
+            foreach (SamhainCandyIngestibleDef entry in entries)
+            {
+                float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(entry.ingestible!.DescriptionDetailed, textWidth));
+                float height = Mathf.Max(IconSize + RowPadding, nameHeight + lineHeight + descriptionHeight + RowPadding);
+                heights.Add(height);
+                contentHeight += height;
+            }
+            rowHeights.Add(heights);
         }
 
-        Rect viewRect = new(0f, 0f, inRect.width - 16f, Mathf.Max(inRect.height, contentHeight));
+        Rect viewRect = new(0f, 0f, contentWidth, Mathf.Max(inRect.height, contentHeight));
         Widgets.BeginScrollView(inRect, ref scrollPosition, viewRect);
         try
         {
             float y = RowPadding;
-            for (int i = 0; i < ingestibles.Count; i++)
+            for (int groupIndex = 0; groupIndex < groups.Count; groupIndex++)
             {
-                SamhainCandyIngestibleDef entry = ingestibles[i];
-                ThingDef thing = entry.ingestible!;
-                float rowHeight = rowHeights[i];
-                Rect row = new(0f, y, viewRect.width, rowHeight);
-                Rect iconRect = new(row.x + 4f, row.y + 4f, IconSize, IconSize);
-                Widgets.DefIcon(iconRect, thing);
-                TipRegion(row, thing);
-
-                float x = iconRect.xMax + 8f;
-                float width = row.width - x - 6f;
+                (string sourceMod, List<SamhainCandyIngestibleDef> entries) = groups[groupIndex];
                 Text.Font = GameFont.Small;
-                Widgets.Label(new Rect(x, y + 2f, width * 0.68f, 24f), thing.LabelCap);
-                Text.Font = GameFont.Tiny;
-                Widgets.Label(new Rect(x + width * 0.68f, y + 2f, width * 0.32f, lineHeight), "OMW_CandyNeedGain".Translate((entry.needGain * 100f).ToString("0.#")));
-                float descriptionY = y + lineHeight + 8f;
-                float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(thing.DescriptionDetailed, width));
-                Widgets.Label(new Rect(x, descriptionY, width, descriptionHeight), thing.DescriptionDetailed);
-                Widgets.DrawLine(new Vector2(row.x, row.yMax - 1f), new Vector2(row.xMax, row.yMax - 1f), new Color(0.35f, 0.35f, 0.35f), 1f);
-                y += rowHeight;
+                Widgets.Label(new Rect(4f, y, viewRect.width - 8f, groupHeaderHeight), sourceMod);
+                Widgets.DrawLine(new Vector2(0f, y + groupHeaderHeight - 2f), new Vector2(viewRect.width, y + groupHeaderHeight - 2f), new Color(0.55f, 0.55f, 0.55f), 1f);
+                y += groupHeaderHeight;
+
+                for (int entryIndex = 0; entryIndex < entries.Count; entryIndex++)
+                {
+                    SamhainCandyIngestibleDef entry = entries[entryIndex];
+                    ThingDef thing = entry.ingestible!;
+                    float rowHeight = rowHeights[groupIndex][entryIndex];
+                    Rect row = new(0f, y, viewRect.width, rowHeight);
+                    Rect iconRect = new(row.x + 4f, row.y + 4f, IconSize, IconSize);
+                    Widgets.DefIcon(iconRect, thing);
+                    TipRegion(row, thing);
+
+                    float x = iconRect.xMax + 8f;
+                    float width = row.width - x - 6f;
+                    Text.Font = GameFont.Small;
+                    Widgets.Label(new Rect(x, y + 2f, width, nameHeight), thing.LabelCap);
+                    Text.Font = GameFont.Tiny;
+                    float statsY = y + nameHeight;
+                    Widgets.Label(new Rect(x, statsY, width * 0.5f, lineHeight), "OMW_CandyNeedGain".Translate((entry.NeedGain * 100f).ToString("0.#")));
+                    string marketValue = thing.GetStatValueAbstract(StatDefOf.MarketValue).ToStringMoney();
+                    Widgets.Label(new Rect(x + width * 0.5f, statsY, width * 0.5f, lineHeight), "OMW_CandyMarketValue".Translate(marketValue));
+                    float descriptionY = statsY + lineHeight + 4f;
+                    float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(thing.DescriptionDetailed, width));
+                    Widgets.Label(new Rect(x, descriptionY, width, descriptionHeight), thing.DescriptionDetailed);
+                    Widgets.DrawLine(new Vector2(row.x, row.yMax - 1f), new Vector2(row.xMax, row.yMax - 1f), new Color(0.35f, 0.35f, 0.35f), 1f);
+                    y += rowHeight;
+                }
+                y += RowPadding;
             }
         }
         finally

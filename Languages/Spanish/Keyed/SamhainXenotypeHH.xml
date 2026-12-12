@@ -9,6 +9,7 @@
   <OMW_SettingsTabEdibles>Comestibles</OMW_SettingsTabEdibles>
   <OMW_NoCandyIngestibles>No hay consumibles para la necesidad de dulces cargados.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Aumento de necesidad: {0}%</OMW_CandyNeedGain>
+  <OMW_CandyMarketValue>Valor de mercado: {0}</OMW_CandyMarketValue>
   <OMW_WorkerSamhainPolicyLabel>Trabajador-Samhain</OMW_WorkerSamhainPolicyLabel>
   <OMW_SoldierSamhainPolicyLabel>Soldado-Samhain</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Estas prendas cubren toda la cabeza, pero no están en la lista de disfraces seleccionados. Al activarlas, pueden elegirse como prendas para la cabeza. Todas empiezan desactivadas.</OMW_AdditionalFullHeadDescription>

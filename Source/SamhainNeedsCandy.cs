@@ -33,8 +33,12 @@ public class Need_SamhainCandy : Need
 
 public class SamhainCandyIngestibleDef : Def
 {
+    public const float NeedGainPerDayFactor = 0.033f;
+
     public ThingDef? ingestible;
-    public float needGain = 0.35f;
+    public float needGainDay = 1f;
+
+    public float NeedGain => needGainDay * NeedGainPerDayFactor;
 }
 
 public class ThoughtWorker_SamhainCandy : ThoughtWorker
@@ -81,7 +85,7 @@ public static class SamhainCandyIngestionPatch
         {
             if (ingestibleDef.ingestible == __instance.def)
             {
-                need.SatisfyByTreat(ingestibleDef.needGain);
+                need.SatisfyByTreat(ingestibleDef.NeedGain);
                 return;
             }
         }
