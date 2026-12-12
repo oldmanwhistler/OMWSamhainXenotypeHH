@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_VCE_SimpleConfection</defName><ingestible>VCE_SimpleConfection</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_VCE_FineConfection</defName><ingestible>VCE_FineConfection</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_VCE_LavishConfection</defName><ingestible>VCE_LavishConfection</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_VCE_GourmetConfection</defName><ingestible>VCE_GourmetConfection</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCE_SimpleConfection</defName>
+    <ingestible>VCE_SimpleConfection</ingestible>
+    <needGainDay>6</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCE_FineConfection</defName>
+    <ingestible>VCE_FineConfection</ingestible>
+    <needGainDay>9</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCE_LavishConfection</defName>
+    <ingestible>VCE_LavishConfection</ingestible>
+    <needGainDay>14</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_VCE_GourmetConfection</defName>
+    <ingestible>VCE_GourmetConfection</ingestible>
+    <needGainDay>22</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>

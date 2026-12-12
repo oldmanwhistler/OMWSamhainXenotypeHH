@@ -125,7 +125,7 @@ public class SamhainXenotypeHHMod : Mod
     private static void WriteCandyIngestiblesCsv()
     {
         StringBuilder csv = new();
-        csv.AppendLine("thing name,needgainsday,market value,mod name");
+        csv.AppendLine("thing name,type,needgainsday,market value,mod name,effects");
         foreach (SamhainCandyIngestibleDef entry in DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading
                      .Where(entry => entry.ingestible != null)
                      .OrderBy(entry => entry.ingestible!.modContentPack?.Name)
@@ -133,10 +133,13 @@ public class SamhainXenotypeHHMod : Mod
         {
             ThingDef thing = entry.ingestible!;
             string thingName = CsvField(thing.LabelCap.ToString());
+            string type = CsvField(IngestibleType(thing));
             string needGainDays = entry.needGainDay.ToString("0.##", CultureInfo.InvariantCulture);
             string marketValue = thing.GetStatValueAbstract(StatDefOf.MarketValue).ToString("0.##", CultureInfo.InvariantCulture);
             string modName = CsvField(thing.modContentPack?.Name ?? "Unknown source");
-            csv.Append(thingName).Append(',').Append(needGainDays).Append(',').Append(marketValue).Append(',').AppendLine(modName);
+            string effects = CsvField(string.Join(" | ", SamhainEdiblesSettingsPage.GetIngestibleEffects(thing)
+                .Select(effect => effect.Replace(',', ';'))));
+            csv.Append(thingName).Append(',').Append(type).Append(',').Append(needGainDays).Append(',').Append(marketValue).Append(',').Append(modName).Append(',').AppendLine(effects);
         }
 
         string path = Path.Combine(GenFilePaths.ConfigFolderPath, "samhain_ingestibles.csv");
@@ -150,6 +153,17 @@ public class SamhainXenotypeHHMod : Mod
             Log.Error($"[OMW] Could not write Samhain ingestibles CSV to '{path}': {exception}");
             Messages.Message("OMW_SamhainIngestiblesCsvFailed".Translate(), MessageTypeDefOf.RejectInput, historical: false);
         }
+    }
+
+    private static string IngestibleType(ThingDef thing)
+    {
+        if (thing.plant != null)
+            return "plant";
+        if (thing.ingestible?.drugCategory != DrugCategory.None)
+            return "drug";
+        if (thing.ingestible?.HumanEdible == true)
+            return "food";
+        return "other";
     }
 
     private static string CsvField(string value)

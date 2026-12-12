@@ -3,6 +3,6 @@
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_HemogenPack</defName>
     <ingestible>HemogenPack</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>0.5</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>

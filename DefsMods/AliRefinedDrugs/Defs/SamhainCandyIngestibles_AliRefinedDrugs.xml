@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_JellyCandy</defName><ingestible>JellyCandy</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_ChocolateAmbrosia</defName><ingestible>ChocolateAmbrosia</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_PsychiteCoffee</defName><ingestible>PsychiteCoffee</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  Defs>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_JellyCandy</defName>
+    <ingestible>JellyCandy</ingestible>
+    <needGainDay>6</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_ChocolateAmbrosia</defName>
+    <ingestible>ChocolateAmbrosia</ingestible>
+    <needGainDay>8</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef>
+    <defName>OMW_SamhainCandy_PsychiteCoffee</defName>
+    <ingestible>PsychiteCoffee</ingestible>
+    <needGainDay>10</needGainDay>
+  </SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  </Defs>

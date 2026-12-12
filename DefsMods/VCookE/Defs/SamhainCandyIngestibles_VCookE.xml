@@ -3,43 +3,43 @@
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCESimpleDessert</defName>
     <ingestible>VCE_SimpleDessert</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>5</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCEFineDessert</defName>
     <ingestible>VCE_FineDessert</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>6</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCELavishDessert</defName>
     <ingestible>VCE_LavishDessert</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>13</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCEGourmetDessert</defName>
     <ingestible>VCE_GourmetDessert</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>22</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCEAgaveNectar</defName>
     <ingestible>VCE_AgaveNectar</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>0.25</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCERawSugar</defName>
     <ingestible>VCE_RawSugar</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>0.5</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_VCEChocolateSyrup</defName>
     <ingestible>VCE_ChocolateSyrup</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>0.5</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
 </Defs>

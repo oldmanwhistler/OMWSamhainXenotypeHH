@@ -110,7 +110,7 @@ internal static class SamhainEdiblesSettingsPage
         TooltipHandler.TipRegion(rect, new TipSignal(tooltip.ToString(), thing.GetHashCode()));
     }
 
-    private static List<string> GetIngestibleEffects(ThingDef thing)
+    internal static List<string> GetIngestibleEffects(ThingDef thing)
     {
         List<string> effects = new();
         IngestibleProperties? ingestible = thing.ingestible;

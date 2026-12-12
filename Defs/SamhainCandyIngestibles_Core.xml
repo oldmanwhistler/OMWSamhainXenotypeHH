@@ -4,24 +4,24 @@
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_Chocolate</defName>
     <ingestible>Chocolate</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>3</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
   
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_Yayo</defName>
     <ingestible>Yayo</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>14</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_GoJuice</defName>
     <ingestible>GoJuice</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>25</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
   
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_HumanMeat</defName>
     <ingestible>Meat_Human</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>0.25</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>

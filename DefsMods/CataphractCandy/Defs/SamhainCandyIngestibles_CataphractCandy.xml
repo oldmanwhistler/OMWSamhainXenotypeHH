@@ -3,6 +3,6 @@
   <SamhainXenotypeHH.SamhainCandyIngestibleDef>
     <defName>OMW_SamhainCandy_CataphractCandy</defName>
     <ingestible>UD_CatCandy</ingestible>
-    <needGainDay>1</needGainDay>
+    <needGainDay>9</needGainDay>
   </SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>
