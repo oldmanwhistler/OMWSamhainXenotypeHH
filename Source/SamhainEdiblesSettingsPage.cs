@@ -41,7 +41,7 @@ internal static class SamhainEdiblesSettingsPage
             foreach (SamhainCandyIngestibleDef entry in entries)
             {
                 float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(entry.ingestible!.DescriptionDetailed, textWidth));
-                float height = Mathf.Max(IconSize + RowPadding, nameHeight + lineHeight + descriptionHeight + RowPadding);
+                float height = Mathf.Max(IconSize + RowPadding, nameHeight + lineHeight * 2f + descriptionHeight + RowPadding);
                 heights.Add(height);
                 contentHeight += height;
             }
@@ -78,9 +78,10 @@ internal static class SamhainEdiblesSettingsPage
                     Text.Font = GameFont.Tiny;
                     float statsY = y + nameHeight;
                     Widgets.Label(new Rect(x, statsY, width * 0.5f, lineHeight), "OMW_CandyNeedGain".Translate((entry.NeedGain * 100f).ToString("0.#")));
+                    Widgets.Label(new Rect(x + width * 0.5f, statsY, width * 0.5f, lineHeight), "OMW_CandyDays".Translate(entry.needGainDay.ToString("0.##")));
                     string marketValue = thing.GetStatValueAbstract(StatDefOf.MarketValue).ToStringMoney();
-                    Widgets.Label(new Rect(x + width * 0.5f, statsY, width * 0.5f, lineHeight), "OMW_CandyMarketValue".Translate(marketValue));
-                    float descriptionY = statsY + lineHeight + 4f;
+                    Widgets.Label(new Rect(x, statsY + lineHeight, width, lineHeight), "OMW_CandyMarketValue".Translate(marketValue));
+                    float descriptionY = statsY + lineHeight * 2f + 4f;
                     float descriptionHeight = Mathf.Max(lineHeight, Text.CalcHeight(thing.DescriptionDetailed, width));
                     Widgets.Label(new Rect(x, descriptionY, width, descriptionHeight), thing.DescriptionDetailed);
                     Widgets.DrawLine(new Vector2(row.x, row.yMax - 1f), new Vector2(row.xMax, row.yMax - 1f), new Color(0.35f, 0.35f, 0.35f), 1f);

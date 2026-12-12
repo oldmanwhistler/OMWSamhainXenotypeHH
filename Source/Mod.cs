@@ -1,3 +1,7 @@
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Text;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -102,5 +106,44 @@ public class SamhainXenotypeHHMod : Mod
             if (SamhainApparelPolicies.ResetSamhainPolicies())
                 Messages.Message("OMW_SamhainApparelPoliciesReset".Translate(), MessageTypeDefOf.PositiveEvent, historical: false);
         }
+
+        Rect exportButton = new(inRect.x, inRect.y + 136f, 280f, 34f);
+        if (Widgets.ButtonText(exportButton, "OMW_WriteSamhainIngestiblesCsv".Translate()))
+            WriteCandyIngestiblesCsv();
+    }
+
+    private static void WriteCandyIngestiblesCsv()
+    {
+        StringBuilder csv = new();
+        csv.AppendLine("thing name,needgainsday,market value,mod name");
+        foreach (SamhainCandyIngestibleDef entry in DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading
+                     .Where(entry => entry.ingestible != null)
+                     .OrderBy(entry => entry.ingestible!.modContentPack?.Name)
+                     .ThenBy(entry => entry.ingestible!.LabelCap.ToString()))
+        {
+            ThingDef thing = entry.ingestible!;
+            string thingName = CsvField(thing.LabelCap.ToString());
+            string needGainDays = entry.needGainDay.ToString("0.##", CultureInfo.InvariantCulture);
+            string marketValue = thing.GetStatValueAbstract(StatDefOf.MarketValue).ToString("0.##", CultureInfo.InvariantCulture);
+            string modName = CsvField(thing.modContentPack?.Name ?? "Unknown source");
+            csv.Append(thingName).Append(',').Append(needGainDays).Append(',').Append(marketValue).Append(',').AppendLine(modName);
+        }
+
+        string path = Path.Combine(GenFilePaths.ConfigFolderPath, "samhain_ingestibles.csv");
+        try
+        {
+            File.WriteAllText(path, csv.ToString(), new UTF8Encoding(true));
+            Messages.Message("OMW_SamhainIngestiblesCsvWritten".Translate(path), MessageTypeDefOf.PositiveEvent, historical: false);
+        }
+        catch (System.Exception exception)
+        {
+            Log.Error($"[OMW] Could not write Samhain ingestibles CSV to '{path}': {exception}");
+            Messages.Message("OMW_SamhainIngestiblesCsvFailed".Translate(), MessageTypeDefOf.RejectInput, historical: false);
+        }
+    }
+
+    private static string CsvField(string value)
+    {
+        return "\"" + value.Replace("\"", "\"\"") + "\"";
     }
 }
