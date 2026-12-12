@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_yogurt</defName><ingestible>yogurt</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_icecream</defName><ingestible>icecream</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_smoothie</defName><ingestible>smoothie</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_Caramel</defName><ingestible>Caramel</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_Hardcandy</defName><ingestible>Hardcandy</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_Taffy</defName><ingestible>Taffy</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>

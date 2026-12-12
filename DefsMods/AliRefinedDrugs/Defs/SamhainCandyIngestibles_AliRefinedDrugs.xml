@@ -3,5 +3,4 @@
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_JellyCandy</defName><ingestible>JellyCandy</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_ChocolateAmbrosia</defName><ingestible>ChocolateAmbrosia</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_PsychiteCoffee</defName><ingestible>PsychiteCoffee</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_SmokeleafCigar</defName><ingestible>SmokeleafCigar</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-</Defs>
+  Defs>

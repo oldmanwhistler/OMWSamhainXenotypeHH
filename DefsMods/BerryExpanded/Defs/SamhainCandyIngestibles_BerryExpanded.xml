@@ -2,9 +2,4 @@
 <Defs>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryCake</defName><ingestible>BDBE_BerryCake</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
   <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryCandy</defName><ingestible>BDBE_BerryCandy</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryJuice</defName><ingestible>BDBE_BerryJuice</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryMush</defName><ingestible>BDBE_BerryMush</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryTea</defName><ingestible>BDBE_BerryTea</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_Raisin</defName><ingestible>BDBE_Raisin</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
-  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_BDBE_BerryJam</defName><ingestible>BDBE_BerryJam</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
 </Defs>
