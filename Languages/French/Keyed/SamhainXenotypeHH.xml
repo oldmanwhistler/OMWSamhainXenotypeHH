@@ -10,6 +10,10 @@
   <OMW_NoCandyIngestibles>Aucun consommable de besoin en friandises n’est chargé.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Gain du besoin : {0} %</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Valeur marchande : {0}</OMW_CandyMarketValue>
+  <OMW_CandyDays>Jours : {0}</OMW_CandyDays>
+  <OMW_WriteSamhainIngestiblesCsv>Écrire samhain_ingestibles.csv</OMW_WriteSamhainIngestiblesCsv>
+  <OMW_SamhainIngestiblesCsvWritten>CSV des consommables Samhain écrit dans {0}.</OMW_SamhainIngestiblesCsvWritten>
+  <OMW_SamhainIngestiblesCsvFailed>Impossible d’écrire le CSV des consommables Samhain. Consultez Player.log.</OMW_SamhainIngestiblesCsvFailed>
   <OMW_WorkerSamhainPolicyLabel>Ouvrier-Samhain</OMW_WorkerSamhainPolicyLabel>
   <OMW_SoldierSamhainPolicyLabel>Soldat-Samhain</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Ces vêtements couvrent toute la tête, mais ne figurent pas dans la liste de costumes sélectionnés. Activés, ils peuvent être choisis comme couvre-chef. Ils sont tous désactivés par défaut.</OMW_AdditionalFullHeadDescription>
@@ -33,4 +37,6 @@
   <OMW_CostumeSourceHeader>Costumes de {0}</OMW_CostumeSourceHeader>
   <OMW_CostumeFullHeadWarning>Attention : ce costume ne compte pas comme un équipement FullHead.</OMW_CostumeFullHeadWarning>
   <OMW_UnknownMod>Source inconnue</OMW_UnknownMod>
+  <OMW_LogCandySpawnDetails>Consigner le diagnostic de génération des consommables</OMW_LogCandySpawnDetails>
+  <OMW_LogCandySpawnDetailsDescription>Lorsque cette option est activée, l’action de débogage de génération des consommables Samhain consigne dans Player.log chaque entrée configurée, son ThingDef et sa classification résolus, ainsi que les résultats de création et de placement.</OMW_LogCandySpawnDetailsDescription>
 </LanguageData>

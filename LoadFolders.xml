@@ -8,6 +8,16 @@
     <li IfModActive="Ludeon.RimWorld.Royalty">DefsMods/Royalty</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">DefsMods/Odyssey</li>
     <li IfModActive="VanillaExpanded.VCookE">DefsMods/VCookE</li>
+    <li IfModActive="Ali.RefinedDrugs">DefsMods/AliRefinedDrugs</li>
+    <li IfModActive="UD.CursedStuff.CataphractCandy">DefsMods/CataphractCandy</li>
+    <li IfModActive="Erin.HotDrink">DefsMods/ErinsHotDrinks</li>
+    <li IfModActive="Crimm.Panzerschokolade">DefsMods/Panzerschokolade</li>
+    <li IfModActive="zal.berryexpanded">DefsMods/BerryExpanded</li>
+    <li IfModActive="pezproject.pezontherim">DefsMods/PezOnTheRim</li>
+    <li IfModActive="VanillaExpanded.VCookEBakery">DefsMods/VCookEBakery</li>
+    <li IfModActive="dismarzero.VGP.VGPGardenGourmet">DefsMods/VGPGardenGourmet</li>
+    <li IfModActive="UnblestMATT.ChocolateRedeux">DefsMods/ChocolateRedeux</li>
+    <li IfModActiveAll="UnblestMATT.ChocolateRedeux, VanillaExpanded.VCookEBakery">DefsMods/ChocolateRedeuxVCookEBakery</li>
     <li IfModActive="VanillaExpanded.VIEHAR">DefsMods/VIEHatsRags</li>
     <li IfModActive="oldmanwhistler.OMWSamTrickRTreatCostume">DefsMods/OMWSamTrickRTreatCostume</li>
     <li IfModActive="BiomesTeam.BiomesFossils">DefsMods/BiomesFossils</li>

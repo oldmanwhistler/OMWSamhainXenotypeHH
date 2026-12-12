@@ -9,6 +9,7 @@ public class SamhainXenotypeHHSettings : ModSettings
     private List<string> disabledCostumeKeys = new();
     private List<string> enabledCostumeKeys = new();
     public bool LogCostumeAssignments;
+    public bool LogCandySpawnDetails;
 
     public bool IsCostumeEnabled(SamhainCostumeSet? costume)
     {
@@ -58,6 +59,7 @@ public class SamhainXenotypeHHSettings : ModSettings
         Scribe_Collections.Look(ref disabledCostumeKeys, "disabledCostumeKeys", LookMode.Value);
         Scribe_Collections.Look(ref enabledCostumeKeys, "enabledCostumeKeys", LookMode.Value);
         Scribe_Values.Look(ref LogCostumeAssignments, "logCostumeAssignments", false);
+        Scribe_Values.Look(ref LogCandySpawnDetails, "logCandySpawnDetails", false);
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
             disabledCostumeKeys ??= new List<string>();

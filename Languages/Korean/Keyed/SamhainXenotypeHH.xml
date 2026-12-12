@@ -10,6 +10,10 @@
   <OMW_NoCandyIngestibles>사탕 욕구를 채우는 섭취물이 로드되지 않았습니다.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>욕구 증가량: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>시장 가치: {0}</OMW_CandyMarketValue>
+  <OMW_CandyDays>일수: {0}</OMW_CandyDays>
+  <OMW_WriteSamhainIngestiblesCsv>samhain_ingestibles.csv 작성</OMW_WriteSamhainIngestiblesCsv>
+  <OMW_SamhainIngestiblesCsvWritten>삼하인 섭취물 CSV를 {0}에 작성했습니다.</OMW_SamhainIngestiblesCsvWritten>
+  <OMW_SamhainIngestiblesCsvFailed>삼하인 섭취물 CSV를 작성하지 못했습니다. Player.log를 확인하세요.</OMW_SamhainIngestiblesCsvFailed>
   <OMW_WorkerSamhainPolicyLabel>작업자-삼하인</OMW_WorkerSamhainPolicyLabel>
   <OMW_SoldierSamhainPolicyLabel>병사-삼하인</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>이 의류는 머리 전체를 덮지만 엄선된 의상 목록에는 포함되지 않습니다. 활성화하면 머리 장비로 선택될 수 있으며, 기본값은 모두 비활성화입니다.</OMW_AdditionalFullHeadDescription>
@@ -33,4 +37,6 @@
   <OMW_CostumeSourceHeader>{0}의 의상</OMW_CostumeSourceHeader>
   <OMW_CostumeFullHeadWarning>경고: 이 의상은 FullHead 착용으로 처리되지 않습니다.</OMW_CostumeFullHeadWarning>
   <OMW_UnknownMod>알 수 없는 출처</OMW_UnknownMod>
+  <OMW_LogCandySpawnDetails>사탕 섭취물 생성 진단 기록</OMW_LogCandySpawnDetails>
+  <OMW_LogCandySpawnDetailsDescription>활성화하면 ‘삼하인 사탕 섭취물 모두 생성’ 디버그 작업이 각 설정 항목, 확인된 ThingDef/분류, 생성 및 배치 결과를 Player.log에 기록합니다.</OMW_LogCandySpawnDetailsDescription>
 </LanguageData>

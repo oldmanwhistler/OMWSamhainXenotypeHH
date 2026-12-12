@@ -10,6 +10,10 @@
   <OMW_NoCandyIngestibles>No candy-need ingestibles are loaded.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Need gain: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Market value: {0}</OMW_CandyMarketValue>
+  <OMW_CandyDays>Days: {0}</OMW_CandyDays>
+  <OMW_WriteSamhainIngestiblesCsv>Write samhain_ingestibles.csv</OMW_WriteSamhainIngestiblesCsv>
+  <OMW_SamhainIngestiblesCsvWritten>Wrote Samhain ingestibles CSV to {0}.</OMW_SamhainIngestiblesCsvWritten>
+  <OMW_SamhainIngestiblesCsvFailed>Could not write the Samhain ingestibles CSV. See Player.log for details.</OMW_SamhainIngestiblesCsvFailed>
   <OMW_WorkerSamhainPolicyLabel>Worker-Masked</OMW_WorkerSamhainPolicyLabel>
   <OMW_SoldierSamhainPolicyLabel>Soldier-Masked</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>These apparel items cover the full head but are not in the curated costume list. Enabled items may be selected as headwear; all start disabled.</OMW_AdditionalFullHeadDescription>
@@ -33,4 +37,6 @@
   <OMW_CostumeSourceHeader>Costumes from {0}</OMW_CostumeSourceHeader>
   <OMW_CostumeFullHeadWarning>Warning: This costume does not count as FullHead wear.</OMW_CostumeFullHeadWarning>
   <OMW_UnknownMod>Unknown source</OMW_UnknownMod>
+  <OMW_LogCandySpawnDetails>Log candy ingestible spawn diagnostics</OMW_LogCandySpawnDetails>
+  <OMW_LogCandySpawnDetailsDescription>When enabled, the Spawn Samhain candy ingestibles debug action logs each configured entry, its resolved ThingDef/classification, and creation and placement results to Player.log.</OMW_LogCandySpawnDetailsDescription>
 </LanguageData>

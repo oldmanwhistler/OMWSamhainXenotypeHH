@@ -10,6 +10,10 @@
   <OMW_NoCandyIngestibles>Не загружено ни одного продукта для потребности в сладком.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Пополнение потребности: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Рыночная стоимость: {0}</OMW_CandyMarketValue>
+  <OMW_CandyDays>Дни: {0}</OMW_CandyDays>
+  <OMW_WriteSamhainIngestiblesCsv>Записать samhain_ingestibles.csv</OMW_WriteSamhainIngestiblesCsv>
+  <OMW_SamhainIngestiblesCsvWritten>CSV лакомств Самхейна записан в {0}.</OMW_SamhainIngestiblesCsvWritten>
+  <OMW_SamhainIngestiblesCsvFailed>Не удалось записать CSV лакомств Самхейна. Подробности в Player.log.</OMW_SamhainIngestiblesCsvFailed>
   <OMW_WorkerSamhainPolicyLabel>Рабочий-Самайн</OMW_WorkerSamhainPolicyLabel>
   <OMW_SoldierSamhainPolicyLabel>Солдат-Самайн</OMW_SoldierSamhainPolicyLabel>
   <OMW_AdditionalFullHeadDescription>Эти предметы закрывают всю голову, но не входят в список подобранных костюмов. Если включить предмет, он может быть выбран в качестве головного убора. По умолчанию все отключены.</OMW_AdditionalFullHeadDescription>
@@ -33,4 +37,6 @@
   <OMW_CostumeSourceHeader>Костюмы из мода «{0}»</OMW_CostumeSourceHeader>
   <OMW_CostumeFullHeadWarning>Внимание: этот костюм не считается покрывающим всю голову (FullHead).</OMW_CostumeFullHeadWarning>
   <OMW_UnknownMod>Неизвестный источник</OMW_UnknownMod>
+  <OMW_LogCandySpawnDetails>Записывать диагностику создания лакомств</OMW_LogCandySpawnDetails>
+  <OMW_LogCandySpawnDetailsDescription>Если включено, действие отладки создания лакомств Самайна записывает в Player.log каждую настроенную запись, найденный ThingDef и его тип, а также результаты создания и размещения.</OMW_LogCandySpawnDetailsDescription>
 </LanguageData>

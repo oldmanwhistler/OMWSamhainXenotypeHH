@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_CR_ChocolateCake</defName><ingestible>CR_ChocolateCake</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_CR_FineChocolateCake</defName><ingestible>CR_FineChocolateCake</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_CR_LavishChocolateCake</defName><ingestible>CR_LavishChocolateCake</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
+  <SamhainXenotypeHH.SamhainCandyIngestibleDef><defName>OMW_SamhainCandy_CR_GourmetChocolateCake</defName><ingestible>CR_GourmetChocolateCake</ingestible><needGainDay>1</needGainDay></SamhainXenotypeHH.SamhainCandyIngestibleDef>
+</Defs>

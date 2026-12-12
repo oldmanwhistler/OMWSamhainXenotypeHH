@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using LudeonTK;
 using RimWorld;
 using Verse;
@@ -45,24 +46,97 @@ public static class DebugActions_Samhain
     {
         Map map = Find.CurrentMap;
         if (map == null)
+        {
+            LogCandySpawn("Aborted: there is no current map.");
             return;
+        }
 
         IntVec3 clickedCell = UI.MouseCell();
         if (!clickedCell.InBounds(map))
             clickedCell = map.Center;
 
-        foreach (SamhainCandyIngestibleDef ingestibleDef in DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading)
-        {
-            ThingDef? thingDef = ingestibleDef.ingestible;
-            if (thingDef == null)
-                continue;
+        List<SamhainCandyIngestibleDef> entries = DefDatabase<SamhainCandyIngestibleDef>.AllDefsListForReading;
+        LogCandySpawn($"Started. Map={map}, tile={map.Tile}, requestedCell={clickedCell}, configuredEntries={entries.Count}.");
+        LogCandySpawn($"Core config lookups: Chocolate={DefDatabase<SamhainCandyIngestibleDef>.GetNamedSilentFail("OMW_SamhainCandy_Chocolate")?.ingestible?.defName ?? "MISSING"}, Yayo={DefDatabase<SamhainCandyIngestibleDef>.GetNamedSilentFail("OMW_SamhainCandy_Yayo")?.ingestible?.defName ?? "MISSING"}, GoJuice={DefDatabase<SamhainCandyIngestibleDef>.GetNamedSilentFail("OMW_SamhainCandy_GoJuice")?.ingestible?.defName ?? "MISSING"}, HumanMeat={DefDatabase<SamhainCandyIngestibleDef>.GetNamedSilentFail("OMW_SamhainCandy_HumanMeat")?.ingestible?.defName ?? "MISSING"}.");
 
-            Thing thing = ThingMaker.MakeThing(thingDef);
-            if (thing.def.stackLimit > 1)
-                thing.stackCount = thing.def.stackLimit;
-            if (!GenPlace.TryPlaceThing(thing, clickedCell, map, ThingPlaceMode.Near))
-                thing.Destroy();
+        ModContentPack? content = LoadedModManager.GetMod<SamhainXenotypeHHMod>()?.Content;
+        if (content != null)
+        {
+            foreach (string folder in content.foldersToLoadDescendingOrder)
+            {
+                string defsDirectory = Path.Combine(folder, "Defs");
+                if (!Directory.Exists(defsDirectory))
+                    continue;
+
+                foreach (string path in Directory.GetFiles(defsDirectory, "SamhainCandyIngestibles*.xml", SearchOption.TopDirectoryOnly))
+                    LogCandySpawn($"FOUND candy XML candidate: {path}.");
+            }
         }
+
+        int spawned = 0;
+        int unresolved = 0;
+        int failed = 0;
+        foreach (SamhainCandyIngestibleDef entry in entries)
+        {
+            ThingDef? thingDef = entry.ingestible;
+            if (thingDef == null)
+            {
+                unresolved++;
+                LogCandySpawn($"SKIP {entry.defName}: ingestible ThingDef reference is null (cross-reference missing or not loaded).");
+                continue;
+            }
+
+            LogCandySpawn($"RESOLVED {entry.defName} -> ThingDef={thingDef.defName}, label={thingDef.LabelCap}, source={thingDef.modContentPack?.Name ?? "unknown"}, class={thingDef.thingClass?.FullName ?? "null"}, category={thingDef.category}, ingestibleProps={thingDef.ingestible != null}, plantProps={thingDef.plant != null}, stackLimit={thingDef.stackLimit}.");
+
+            Thing? thing = null;
+            try
+            {
+                thing = ThingMaker.MakeThing(thingDef);
+                if (thing.def.stackLimit > 1)
+                    thing.stackCount = thing.def.stackLimit;
+                LogCandySpawn($"CREATED Thing={thing}, stackCount={thing.stackCount}.");
+            }
+            catch (System.Exception exception)
+            {
+                failed++;
+                LogCandySpawn($"MAKE FAILED {entry.defName} / {thingDef.defName}: {exception}");
+                if (thing != null && !thing.Destroyed)
+                    thing.Destroy();
+                continue;
+            }
+
+            try
+            {
+                bool placed = GenPlace.TryPlaceThing(thing, clickedCell, map, ThingPlaceMode.Near, out Thing? placedThing);
+                if (placed)
+                {
+                    spawned++;
+                    LogCandySpawn($"PLACED {entry.defName} / {thingDef.defName} at {placedThing?.Position.ToString() ?? "unknown cell"}; resultingThing={placedThing}.");
+                }
+                else
+                {
+                    failed++;
+                    LogCandySpawn($"PLACE FAILED {entry.defName} / {thingDef.defName} near {clickedCell}; destroying unplaced Thing.");
+                    if (!thing.Destroyed)
+                        thing.Destroy();
+                }
+            }
+            catch (System.Exception exception)
+            {
+                failed++;
+                LogCandySpawn($"PLACE EXCEPTION {entry.defName} / {thingDef.defName}: {exception}");
+                if (!thing.Destroyed)
+                    thing.Destroy();
+            }
+        }
+
+        LogCandySpawn($"Finished. Configured={entries.Count}, placed={spawned}, unresolved={unresolved}, failed={failed}.");
+    }
+
+    private static void LogCandySpawn(string message)
+    {
+        if (SamhainXenotypeHHMod.ActiveSettings?.LogCandySpawnDetails == true)
+            Log.Message($"[OMW][CandySpawn] {message}");
     }
 
     private static void SpawnAllCostumes(bool child, IntVec3 clickedCell)

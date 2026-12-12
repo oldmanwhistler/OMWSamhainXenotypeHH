@@ -100,14 +100,24 @@ public class SamhainXenotypeHHMod : Mod
         }
         Widgets.Label(new Rect(inRect.x, inRect.y + 36f, inRect.width, 44f), "OMW_LogCostumeAssignmentsDescription".Translate());
 
-        Rect resetButton = new(inRect.x, inRect.y + 92f, 280f, 34f);
+        bool logCandySpawnDetails = Settings.LogCandySpawnDetails;
+        Widgets.CheckboxLabeled(new Rect(inRect.x, inRect.y + 82f, inRect.width, 30f), "OMW_LogCandySpawnDetails".Translate(), ref logCandySpawnDetails);
+        if (logCandySpawnDetails != Settings.LogCandySpawnDetails)
+        {
+            Settings.LogCandySpawnDetails = logCandySpawnDetails;
+            WriteSettings();
+            Log.Message($"[OMW] Candy spawn diagnostics {(logCandySpawnDetails ? "enabled" : "disabled")}.");
+        }
+        Widgets.Label(new Rect(inRect.x, inRect.y + 114f, inRect.width, 44f), "OMW_LogCandySpawnDetailsDescription".Translate());
+
+        Rect resetButton = new(inRect.x, inRect.y + 164f, 280f, 34f);
         if (Widgets.ButtonText(resetButton, "OMW_ResetSamhainApparelPolicies".Translate()))
         {
             if (SamhainApparelPolicies.ResetSamhainPolicies())
                 Messages.Message("OMW_SamhainApparelPoliciesReset".Translate(), MessageTypeDefOf.PositiveEvent, historical: false);
         }
 
-        Rect exportButton = new(inRect.x, inRect.y + 136f, 280f, 34f);
+        Rect exportButton = new(inRect.x, inRect.y + 208f, 280f, 34f);
         if (Widgets.ButtonText(exportButton, "OMW_WriteSamhainIngestiblesCsv".Translate()))
             WriteCandyIngestiblesCsv();
     }
