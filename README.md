@@ -49,11 +49,19 @@ There is a mod setting on the Debug tab that will update the apparel policy if y
 
 ## Candy Need
 
-The Sweet Tooth gene enables the Candy need. The mod settings Candy tab has a [list of all the food/drugs that satisfy the candy need](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy.md) based on the other mods you have installed.
+The Sweet Tooth gene enables the Candy need. 
 
 ![gene](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/sweet_tooth.png)
 
 ![Candy](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/need_sweets.png)
+
+## Candies
+
+The mod settings Candy tab [lists of all the food/drugs that satisfy the candy need](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy.md).
+
+![candies](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/candies.png)
+
+See [list of mods supported for the Candy need](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy-Supported.md)
 
 ## Costume Pool
 
