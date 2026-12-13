@@ -17,12 +17,13 @@ public class Need_SamhainCandy : Need
             CurLevel < 0.7f ? SamhainCandyCategory.Satisfied : 
             CurLevel < 0.85f ? SamhainCandyCategory.VerySatisfied : SamhainCandyCategory.Humming;
 
-    public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true;
+    public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true && SamhainXenotypeHHMod.ActiveSettings?.CandyNeedEnabled != false;
 
     public override void NeedInterval()
     {
-        if (!IsFrozen)
-            CurLevel -= def.fallPerDay / 60000f * 150f;
+        SamhainXenotypeHHSettings? settings = SamhainXenotypeHHMod.ActiveSettings;
+        if (!IsFrozen && settings?.CandyNeedEnabled != false)
+            CurLevel -= (settings?.CandyFallPerDay ?? def.fallPerDay) / 60000f * 150f;
     }
 
     public void SatisfyByTreat(float amount)
@@ -45,6 +46,8 @@ public class ThoughtWorker_SamhainCandy : ThoughtWorker
 {
     protected override ThoughtState CurrentStateInternal(Pawn pawn)
     {
+        if (SamhainXenotypeHHMod.ActiveSettings?.CandyNeedEnabled == false)
+            return ThoughtState.Inactive;
         Need_SamhainCandy need = pawn?.needs?.TryGetNeed<Need_SamhainCandy>();
         if (need == null) return ThoughtState.Inactive;
 
@@ -75,6 +78,9 @@ public static class SamhainCandyIngestionPatch
     private static void IngestedPostfix(Thing __instance, Pawn ingester)
     {
         if (__instance == null || ingester?.needs == null)
+            return;
+
+        if (SamhainXenotypeHHMod.ActiveSettings?.CandyNeedEnabled == false)
             return;
 
         Need_SamhainCandy need = ingester.needs.TryGetNeed<Need_SamhainCandy>();

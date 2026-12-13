@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>デバッグ</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>サムハインの服装ポリシーをリセット</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>標準の作業者・兵士ポリシーからサムハインの服装ポリシーをリセットしました。</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>食べ物</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>キャンディ</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>コントロール</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>Maskedの欲求を有効化</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>Maskedの毎時上昇率：{0}（0–{1}）</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>Maskedの毎時減少率：{0}（0–{1}）</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>キャンディ欲求を有効化</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>キャンディ欲求の日次減少率：{0}（0–{1}）</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>キャンディ欲求を満たす消耗品は読み込まれていません。</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>欲求の回復量：{0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>市場価値：{0}</OMW_CandyMarketValue>

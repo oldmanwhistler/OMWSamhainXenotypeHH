@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>调试</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>重置萨温服装规则</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>已根据默认工人和士兵规则重置萨温服装规则。</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>可食用物</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>糖果</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>控制</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>启用伪装需求</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>伪装需求每小时上升：{0}（0–{1}）</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>伪装需求每小时下降：{0}（0–{1}）</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>启用糖果需求</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>糖果需求每日下降：{0}（0–{1}）</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>没有已加载的糖果需求消耗品。</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>需求增量：{0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>市场价值：{0}</OMW_CandyMarketValue>

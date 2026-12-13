@@ -29,9 +29,10 @@ Inspired by [Sam: The Soul of Halloween](https://samthesoulofhalloween.com/) cre
 
 These aren't required but they unlock additional content.
 
-- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) - Adds ideology presets.
-- [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) - Desserts and sugar fulfill Sweet Tooth candy need.
-- [Sam's Trick or Treat costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - Costume from the movie.
+- [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) - Enables more ideology presets.
+- [Sam's Trick or Treat costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - Costume from the movie added to starting scenario.
+- [Candy Need supported mods](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy-Supported.md)
+- [Masked Need supported mods](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Costumes-Supported.md)
 
 ## Masked Need
 
@@ -100,7 +101,8 @@ Roleplay as Jawas.
 
 ## Technical Details
 
-- Safe to add to save. Safe to remove from save if you leave the base Samhain Xenotype mod in.
+- Safe to add to save. Safe to remove from save.
+- Mod setting to disable Masked/Candy needs to tweak the rates of increase/decrease. If you don't want to use either need then don't use this mod.
 - There are several costume masks that aren't FullHead apparel, but I patch them so they work with the anonymity need because they are COOL and HALLOWEEN THEMED.
   - Lava’s Spooky Halloween: Cambion Mask, Harlequin Mask, Devil Mask, Skull Mask — originally Eyes.
   - Lisa’s Peasant Apparel: Executioner Hood, Plague Doctor Mask — originally UpperHead.

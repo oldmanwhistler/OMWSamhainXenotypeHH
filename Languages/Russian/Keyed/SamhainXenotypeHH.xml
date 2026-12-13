@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>Отладка</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>Сбросить правила одежды Самайна</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>Правила одежды Самайна сброшены по стандартным правилам рабочего и солдата.</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>Еда</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>Конфеты</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>Управление</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>Включить потребность Masked</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>Рост Masked в час: {0} (0–{1})</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>Спад Masked в час: {0} (0–{1})</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>Включить потребность в конфетах</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>Спад потребности в конфетах за день: {0} (0–{1})</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>Не загружено ни одного продукта для потребности в сладком.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Пополнение потребности: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Рыночная стоимость: {0}</OMW_CandyMarketValue>

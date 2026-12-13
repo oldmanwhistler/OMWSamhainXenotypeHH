@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>Debug</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>Reset Samhain Apparel policies</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>Samhain Apparel policies reset from the default Worker and Soldier policies.</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>Edibles</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>Candy</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>Controls</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>Enable Masked Need</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>Masked rise per hour: {0} (0–{1})</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>Masked fall per hour: {0} (0–{1})</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>Enable Candy Need</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>Candy fall per day: {0} (0–{1})</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>No candy-need ingestibles are loaded.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Need gain: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Market value: {0}</OMW_CandyMarketValue>

@@ -29,11 +29,12 @@ public class SamhainXenotypeHHMod : Mod
     public override void DoSettingsWindowContents(Rect inRect)
     {
         const float tabHeight = 34f;
-        float tabWidth = inRect.width / 4f;
+        float tabWidth = inRect.width / 5f;
         Rect costumesTab = new(inRect.x, inRect.y, tabWidth, tabHeight);
         Rect additionalTab = new(inRect.x + tabWidth, inRect.y, tabWidth, tabHeight);
-        Rect loggingTab = new(inRect.x + tabWidth * 2f, inRect.y, tabWidth, tabHeight);
-        Rect ediblesTab = new(inRect.x + tabWidth * 3f, inRect.y, tabWidth, tabHeight);
+        Rect candyTab = new(inRect.x + tabWidth * 2f, inRect.y, tabWidth, tabHeight);
+        Rect debugTab = new(inRect.x + tabWidth * 3f, inRect.y, tabWidth, tabHeight);
+        Rect controlsTab = new(inRect.x + tabWidth * 4f, inRect.y, tabWidth, tabHeight);
 
         if (selectedSettingsTab == 0)
             Widgets.DrawHighlight(costumesTab);
@@ -46,14 +47,19 @@ public class SamhainXenotypeHHMod : Mod
             selectedSettingsTab = 1;
 
         if (selectedSettingsTab == 2)
-            Widgets.DrawHighlight(loggingTab);
-        if (Widgets.ButtonText(loggingTab, "OMW_SettingsTabDebug".Translate()))
+            Widgets.DrawHighlight(candyTab);
+        if (Widgets.ButtonText(candyTab, "OMW_SettingsTabCandy".Translate()))
             selectedSettingsTab = 2;
 
         if (selectedSettingsTab == 3)
-            Widgets.DrawHighlight(ediblesTab);
-        if (Widgets.ButtonText(ediblesTab, "OMW_SettingsTabEdibles".Translate()))
+            Widgets.DrawHighlight(debugTab);
+        if (Widgets.ButtonText(debugTab, "OMW_SettingsTabDebug".Translate()))
             selectedSettingsTab = 3;
+
+        if (selectedSettingsTab == 4)
+            Widgets.DrawHighlight(controlsTab);
+        if (Widgets.ButtonText(controlsTab, "OMW_SettingsTabControls".Translate()))
+            selectedSettingsTab = 4;
 
         Rect contents = new(inRect.x, inRect.y + tabHeight + 6f, inRect.width, inRect.height - tabHeight - 6f);
         if (selectedSettingsTab == 0)
@@ -83,9 +89,61 @@ public class SamhainXenotypeHHMod : Mod
         else if (selectedSettingsTab == 1)
             SamhainAdditionalFullHeadSettingsPage.Draw(contents, Settings, ref additionalFullHeadScrollPosition, WriteSettings);
         else if (selectedSettingsTab == 2)
+            SamhainEdiblesSettingsPage.Draw(contents, ref ediblesScrollPosition);
+        else if (selectedSettingsTab == 3)
             DrawDebugSettings(contents);
         else
-            SamhainEdiblesSettingsPage.Draw(contents, ref ediblesScrollPosition);
+            DrawControlsSettings(contents);
+    }
+
+    private void DrawControlsSettings(Rect inRect)
+    {
+        float y = inRect.y + 4f;
+        bool maskedEnabled = Settings.MaskedNeedEnabled;
+        Widgets.CheckboxLabeled(new Rect(inRect.x, y, inRect.width, 30f), "OMW_EnableMaskedNeed".Translate(), ref maskedEnabled);
+        if (maskedEnabled != Settings.MaskedNeedEnabled)
+        {
+            Settings.MaskedNeedEnabled = maskedEnabled;
+            WriteSettings();
+        }
+        y += 38f;
+
+        DrawControlRateSlider(inRect, ref y, "OMW_MaskedRisePerHour".Translate(
+            Settings.MaskedRisePerHour.ToString("0.####", CultureInfo.InvariantCulture),
+            (SamhainXenotypeHHSettings.DefaultMaskedRisePerHour * 5f).ToString("0.####", CultureInfo.InvariantCulture)),
+            Settings.MaskedRisePerHour, Mathf.Max(SamhainXenotypeHHSettings.DefaultMaskedRisePerHour * 5f, 0.01f),
+            value => { Settings.MaskedRisePerHour = value; WriteSettings(); });
+        DrawControlRateSlider(inRect, ref y, "OMW_MaskedFallPerHour".Translate(
+            Settings.MaskedFallPerHour.ToString("0.####", CultureInfo.InvariantCulture),
+            (SamhainXenotypeHHSettings.DefaultMaskedFallPerHour * 5f).ToString("0.####", CultureInfo.InvariantCulture)),
+            Settings.MaskedFallPerHour, Mathf.Max(SamhainXenotypeHHSettings.DefaultMaskedFallPerHour * 5f, 0.01f),
+            value => { Settings.MaskedFallPerHour = value; WriteSettings(); });
+
+        y += 8f;
+        bool candyEnabled = Settings.CandyNeedEnabled;
+        Widgets.CheckboxLabeled(new Rect(inRect.x, y, inRect.width, 30f), "OMW_EnableCandyNeed".Translate(), ref candyEnabled);
+        if (candyEnabled != Settings.CandyNeedEnabled)
+        {
+            Settings.CandyNeedEnabled = candyEnabled;
+            WriteSettings();
+        }
+        y += 38f;
+
+        DrawControlRateSlider(inRect, ref y, "OMW_CandyFallPerDay".Translate(
+            Settings.CandyFallPerDay.ToString("0.####", CultureInfo.InvariantCulture),
+            (SamhainXenotypeHHSettings.DefaultCandyFallPerDay * 5f).ToString("0.####", CultureInfo.InvariantCulture)),
+            Settings.CandyFallPerDay, Mathf.Max(SamhainXenotypeHHSettings.DefaultCandyFallPerDay * 5f, 0.01f),
+            value => { Settings.CandyFallPerDay = value; WriteSettings(); });
+    }
+
+    private static void DrawControlRateSlider(Rect inRect, ref float y, string label, float value, float maximum, System.Action<float> onChange)
+    {
+        Widgets.Label(new Rect(inRect.x, y, inRect.width, 24f), label);
+        y += 22f;
+        float updated = Widgets.HorizontalSlider(new Rect(inRect.x, y, inRect.width, 20f), value, 0f, maximum, roundTo: 0.0001f);
+        y += 34f;
+        if (!Mathf.Approximately(updated, value))
+            onChange(updated);
     }
 
     private void DrawDebugSettings(Rect inRect)

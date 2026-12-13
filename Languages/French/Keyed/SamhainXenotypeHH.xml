@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>Débogage</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>Réinitialiser les tenues Samhain</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>Les tenues Samhain ont été recréées depuis les tenues Ouvrier et Soldat par défaut.</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>Consommables</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>Bonbons</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>Contrôles</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>Activer le besoin Masked</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>Hausse de Masked par heure : {0} (0–{1})</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>Baisse de Masked par heure : {0} (0–{1})</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>Activer le besoin Candy</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>Baisse de Candy par jour : {0} (0–{1})</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>Aucun consommable de besoin en friandises n’est chargé.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Gain du besoin : {0} %</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Valeur marchande : {0}</OMW_CandyMarketValue>

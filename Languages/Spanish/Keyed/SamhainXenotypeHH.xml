@@ -6,7 +6,13 @@
   <OMW_SettingsTabDebug>Depuración</OMW_SettingsTabDebug>
   <OMW_ResetSamhainApparelPolicies>Restablecer políticas de ropa Samhain</OMW_ResetSamhainApparelPolicies>
   <OMW_SamhainApparelPoliciesReset>Las políticas Samhain se restablecieron a partir de las políticas predeterminadas de trabajador y soldado.</OMW_SamhainApparelPoliciesReset>
-  <OMW_SettingsTabEdibles>Comestibles</OMW_SettingsTabEdibles>
+  <OMW_SettingsTabCandy>Dulces</OMW_SettingsTabCandy>
+  <OMW_SettingsTabControls>Controles</OMW_SettingsTabControls>
+  <OMW_EnableMaskedNeed>Activar necesidad Masked</OMW_EnableMaskedNeed>
+  <OMW_MaskedRisePerHour>Aumento de Masked por hora: {0} (0–{1})</OMW_MaskedRisePerHour>
+  <OMW_MaskedFallPerHour>Descenso de Masked por hora: {0} (0–{1})</OMW_MaskedFallPerHour>
+  <OMW_EnableCandyNeed>Activar necesidad de dulces</OMW_EnableCandyNeed>
+  <OMW_CandyFallPerDay>Descenso de necesidad de dulces por día: {0} (0–{1})</OMW_CandyFallPerDay>
   <OMW_NoCandyIngestibles>No hay consumibles para la necesidad de dulces cargados.</OMW_NoCandyIngestibles>
   <OMW_CandyNeedGain>Aumento de necesidad: {0}%</OMW_CandyNeedGain>
   <OMW_CandyMarketValue>Valor de mercado: {0}</OMW_CandyMarketValue>

@@ -18,16 +18,19 @@ public class Need_SamhainMasked : Need
                 CurLevel < 0.75f ? SamhainMaskedCategory.Anonymous : 
                 SamhainMaskedCategory.CompletelyAnonymous;
 
-    public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true;
+    public override bool ShowOnNeedList => pawn?.genes?.EnablesNeed(def) == true && SamhainXenotypeHHMod.ActiveSettings?.MaskedNeedEnabled != false;
 
     public override void NeedInterval()
     {
-        if (IsFrozen || pawn?.apparel?.WornApparel == null) return;
+        SamhainXenotypeHHSettings? settings = SamhainXenotypeHHMod.ActiveSettings;
+        if (settings?.MaskedNeedEnabled == false || IsFrozen || pawn?.apparel?.WornApparel == null) return;
         bool covered = false;
         List<Apparel> apparel = pawn.apparel.WornApparel;
         for (int i = 0; i < apparel.Count; i++)
             if (apparel[i].def.apparel.bodyPartGroups.Contains(BodyPartGroupDefOf.FullHead)) { covered = true; break; }
-        CurLevel += (covered ? def.seekerRisePerHour : -def.seekerFallPerHour) / 250f;
+        float risePerHour = settings?.MaskedRisePerHour ?? def.seekerRisePerHour;
+        float fallPerHour = settings?.MaskedFallPerHour ?? def.seekerFallPerHour;
+        CurLevel += (covered ? risePerHour : -fallPerHour) / 250f;
     }
 }
 
@@ -35,6 +38,8 @@ public class ThoughtWorker_SamhainNeedMasked : ThoughtWorker
 {
     protected override ThoughtState CurrentStateInternal(Pawn pawn)
     {
+        if (SamhainXenotypeHHMod.ActiveSettings?.MaskedNeedEnabled == false)
+            return ThoughtState.Inactive;
         Need_SamhainMasked need = pawn?.needs?.TryGetNeed<Need_SamhainMasked>();
         if (need == null) return ThoughtState.Inactive;
         return need.Category switch

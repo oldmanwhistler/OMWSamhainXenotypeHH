@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -10,6 +11,11 @@ public class SamhainXenotypeHHSettings : ModSettings
     private List<string> enabledCostumeKeys = new();
     public bool LogCostumeAssignments;
     public bool LogCandySpawnDetails;
+    public bool MaskedNeedEnabled = true;
+    public float MaskedRisePerHour = 0.60f;
+    public float MaskedFallPerHour = 0.02f;
+    public bool CandyNeedEnabled = true;
+    public float CandyFallPerDay = 0.033333335f;
 
     public bool IsCostumeEnabled(SamhainCostumeSet? costume)
     {
@@ -48,6 +54,10 @@ public class SamhainXenotypeHHSettings : ModSettings
         enabledCostumeKeys.Clear();
     }
 
+    public static float DefaultMaskedRisePerHour => DefDatabase<NeedDef>.GetNamedSilentFail("OMW_Samhain_Masked")?.seekerRisePerHour ?? 0.60f;
+    public static float DefaultMaskedFallPerHour => DefDatabase<NeedDef>.GetNamedSilentFail("OMW_Samhain_Masked")?.seekerFallPerHour ?? 0.02f;
+    public static float DefaultCandyFallPerDay => DefDatabase<NeedDef>.GetNamedSilentFail("OMW_Samhain_Candy")?.fallPerDay ?? 0.033333335f;
+
     public static string CostumeKey(SamhainCostumeSet costume)
     {
         return (costume.headwear?.defName ?? string.Empty) + "|" + (costume.bodyPiece?.defName ?? string.Empty);
@@ -60,6 +70,11 @@ public class SamhainXenotypeHHSettings : ModSettings
         Scribe_Collections.Look(ref enabledCostumeKeys, "enabledCostumeKeys", LookMode.Value);
         Scribe_Values.Look(ref LogCostumeAssignments, "logCostumeAssignments", false);
         Scribe_Values.Look(ref LogCandySpawnDetails, "logCandySpawnDetails", false);
+        Scribe_Values.Look(ref MaskedNeedEnabled, "maskedNeedEnabled", true);
+        Scribe_Values.Look(ref MaskedRisePerHour, "maskedRisePerHour", DefaultMaskedRisePerHour);
+        Scribe_Values.Look(ref MaskedFallPerHour, "maskedFallPerHour", DefaultMaskedFallPerHour);
+        Scribe_Values.Look(ref CandyNeedEnabled, "candyNeedEnabled", true);
+        Scribe_Values.Look(ref CandyFallPerDay, "candyFallPerDay", DefaultCandyFallPerDay);
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
             disabledCostumeKeys ??= new List<string>();
