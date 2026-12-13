@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Make the open helmets usable as FullHead costumes in this pool. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Helmet_CrestedSteelG"]/apparel/bodyPartGroups</xpath>
+    <value><bodyPartGroups><li>FullHead</li></bodyPartGroups></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Helmet_HexHeadsetG"]/apparel/bodyPartGroups</xpath>
+    <value><bodyPartGroups><li>FullHead</li></bodyPartGroups></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Helmet_HighCutCamoG"]/apparel/bodyPartGroups</xpath>
+    <value><bodyPartGroups><li>FullHead</li></bodyPartGroups></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Helmet_PaddedCrewG"]/apparel/bodyPartGroups</xpath>
+    <value><bodyPartGroups><li>FullHead</li></bodyPartGroups></value>
+  </Operation>
+
+  <!-- Treat face masks as FullHead so the costume pool and assignment checks accept them. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_BallisticG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_GreenGasG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_PanoramaG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_BlackWindowG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_RoundLensG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="ARS_HDG_Mask_HalfRespiratorG"]/apparel/bodyPartGroups</xpath>
+    <value><li>FullHead</li></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/SamhainXenotypeHH.SamhainCostumePoolDef[defName="OMW_SamhainCostumePool"]/adultCostumes</xpath>
+    <value>
+      <li><headwear>ARS_HDG_Helmet_CrestedSteelG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_HexHeadsetG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_HighCutCamoG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_PaddedCrewG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_CamoGaiterG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_VisorJawG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_SlitVisorG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_DisposalG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_CamoJawG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_RiotRespiratorG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_AviatorG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_BreacherG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_BarredVisorG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Helmet_LongVisorG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_BallisticG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_GreenGasG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_PanoramaG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_BlackWindowG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_RoundLensG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_HoodGasG</headwear><defaultEnabled>true</defaultEnabled></li>
+      <li><headwear>ARS_HDG_Mask_HalfRespiratorG</headwear><defaultEnabled>true</defaultEnabled></li>
+    </value>
+  </Operation>
+</Patch>

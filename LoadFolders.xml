@@ -23,6 +23,7 @@
     <li IfModActive="BiomesTeam.BiomesFossils">DefsMods/BiomesFossils</li>
     <li IfModActive="Lava.MO.SpookyHalloweenExtravaganza">DefsMods/LavasSpooky</li>
     <li IfModActive="ziom.arsenalhalloween">DefsMods/ArsenalHalloween</li>
+    <li IfModActive="ziom.arsenalapparelheadgear">DefsMods/ArsenalHeadgear</li>
     <li IfModActive="Hysteria82.MousekinPeasantApparel">DefsMods/LisasPeasantApparel</li>
     <li IfModActive="Mlie.DeadpoolsOutfit">DefsMods/DeadpoolsOutfit</li>
     <li IfModActive="zal.clownmod">DefsMods/ClownMod</li>

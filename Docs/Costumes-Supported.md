@@ -30,6 +30,10 @@ Any FullHead apparel can also be enabled as a costume in the mod settings even i
 
 ### [Arsenal Halloween](https://steamcommunity.com/sharedfiles/filedetails/?id=3828650645)
 
+### [Arsenal Apparel-Headgear](https://steamcommunity.com/sharedfiles/filedetails/?id=3845751807)
+
+Supports all 14 helmets and 7 masks. The white kepi, floppy camo cover, netted veil, and optic mount are intentionally excluded. Four open helmets and six face masks are patched to count as FullHead apparel for the costume pool.
+
 ![Arsenal Halloween 1](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/Costumes/ArsenalHalloween1.png)
 
 ![Arsenal Halloween 1](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/Costumes/ArsenalHalloween2.png)
