@@ -49,7 +49,8 @@ public class ThoughtWorker_SamhainCandy : ThoughtWorker
         if (SamhainXenotypeHHMod.ActiveSettings?.CandyNeedEnabled == false)
             return ThoughtState.Inactive;
         Need_SamhainCandy need = pawn?.needs?.TryGetNeed<Need_SamhainCandy>();
-        if (need == null) return ThoughtState.Inactive;
+        if (need == null || pawn?.genes?.EnablesNeed(need.def) != true)
+            return ThoughtState.Inactive;
 
         return need.Category switch
         {

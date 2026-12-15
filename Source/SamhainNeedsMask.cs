@@ -41,7 +41,8 @@ public class ThoughtWorker_SamhainNeedMasked : ThoughtWorker
         if (SamhainXenotypeHHMod.ActiveSettings?.MaskedNeedEnabled == false)
             return ThoughtState.Inactive;
         Need_SamhainMasked need = pawn?.needs?.TryGetNeed<Need_SamhainMasked>();
-        if (need == null) return ThoughtState.Inactive;
+        if (need == null || pawn?.genes?.EnablesNeed(need.def) != true)
+            return ThoughtState.Inactive;
         return need.Category switch
         {
             SamhainMaskedCategory.Violated => ThoughtState.ActiveAtStage(0),
