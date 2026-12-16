@@ -1,6 +1,6 @@
 # Samhain Xenotype - Hidden Hungers
 
-- EN: Adds Dessert need and Anonymity need to the [Samhain Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3829680933) to fully unlock their Halloween horror theme.
+- EN: Adds Masked (Anonymity) and Candy craving needs to the [Samhain Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3829680933) to fully unlock their Halloween horror theme.
 - ZH: 为“萨温”（Samhain）异种类型添加了“甜点需求”与“匿名需求”，从而完整呈现其万圣节恐怖主题。
 - KO: '삼하인(Samhain)' 제노타입에 '디저트' 욕구와 '익명성' 욕구를 추가하여, 할로윈 공포 테마를 온전히 구현할 수 있도록 합니다.
 - JA: サムハイン（Samhain）」ゼノタイプに「デザート」と「匿名性」の欲求を追加し、ハロウィーンのホラーというテーマを最大限に引き出します。
@@ -32,7 +32,7 @@ These aren't required but they unlock additional content.
 - [Vanilla Memes and Structures Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500) - Enables more ideology presets.
 - [Sam's Trick or Treat costume](https://steamcommunity.com/sharedfiles/filedetails/?id=3827335380) - Costume from the movie added to starting scenario.
 - [Candy Need supported mods](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Candy-Supported.md)
-- [Masked Need supported mods](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Costumes-Supported.md)
+- [Masked Need supported mods](https://github.com/oldmanwhistler/OMWSamhainXenotypeHH/blob/main/Docs/Costumes-Supported.md)****
 
 ## Masked Need
 
@@ -50,7 +50,7 @@ There is a mod setting on the Debug tab that will update the apparel policy if y
 
 ## Candy Need
 
-The Sweet Tooth gene enables the Candy need. 
+The Sweet Tooth gene enables the Candy need.
 
 ![gene](https://raw.githubusercontent.com/oldmanwhistler/OMWSamhainXenotypeHH/refs/heads/main/Docs/images/sweet_tooth.png)
 
@@ -101,7 +101,7 @@ Roleplay as Jawas.
 
 ## Technical Details
 
-- Safe to add to save. Safe to remove from save.
+- Safe to add to save. Safe to remove from save.****
 - Mod setting to disable Masked/Candy needs to tweak the rates of increase/decrease. If you don't want to use either need then don't use this mod.
 - There are several costume masks that aren't FullHead apparel, but I patch them so they work with the anonymity need because they are COOL and HALLOWEEN THEMED.
   - Lava’s Spooky Halloween: Cambion Mask, Harlequin Mask, Devil Mask, Skull Mask — originally Eyes.
